@@ -1,8 +1,13 @@
 from __future__ import annotations
 import json
+import os
 from pathlib import Path
 import typer
 from rich import print
+from dotenv import load_dotenv
+
+load_dotenv()
+
 from src.reflexion_lab.agents import ReActAgent, ReflexionAgent
 from src.reflexion_lab.reporting import build_report, save_report
 from src.reflexion_lab.utils import load_dataset, save_jsonl
@@ -19,7 +24,8 @@ def main(dataset: str = "data/hotpot_mini.json", out_dir: str = "outputs/sample_
     out_path = Path(out_dir)
     save_jsonl(out_path / "react_runs.jsonl", react_records)
     save_jsonl(out_path / "reflexion_runs.jsonl", reflexion_records)
-    report = build_report(all_records, dataset_name=Path(dataset).name, mode="mock")
+    mode = "mock" if os.environ.get("USE_MOCK", "1") == "1" else "real"
+    report = build_report(all_records, dataset_name=Path(dataset).name, mode=mode)
     json_path, md_path = save_report(report, out_path)
     print(f"[green]Saved[/green] {json_path}")
     print(f"[green]Saved[/green] {md_path}")
