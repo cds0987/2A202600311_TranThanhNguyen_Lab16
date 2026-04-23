@@ -1,0 +1,401 @@
+qid,agent_type,is_correct,attempts,token_estimate,latency_ms,failure_mode,gold_answer,predicted_answer,reflection_count
+5ae143ed55429920d5234360,react,True,1,1194,3000,none,1755,1755,0
+5abc19705542993a06baf86e,react,True,1,1607,2122,none,Dutch,Dutch,0
+5ac3e0f7554299194317388b,react,True,1,1568,1955,none,Kevin Spacey,Kevin Spacey,0
+5ae518655542993aec5ec139,react,True,1,1632,2878,none,40 members,40 members,0
+5ab985eb554299131ca42360,react,True,1,2055,1905,none,Greyia,Greyia,0
+5a8753d95542994846c1cd63,react,False,1,1207,2653,wrong_final_answer,yes,No,0
+5ab97d0a5542996be202051e,react,True,1,1830,2158,none,John André,John André,0
+5adef1b35542993a75d263af,react,True,1,1345,2248,none,Salma Hayek Pinault,Salma Hayek,0
+5a73b55855429978a71e9086,react,True,1,1984,2026,none,Gatwick Airport,Gatwick Airport,0
+5ae80919554299540e5a56f6,react,True,1,1373,2444,none,The Changing Scottish Landscape,"""The Changing Scottish Landscape""",0
+5ae361605542994393b9e69b,react,False,1,1910,2276,wrong_final_answer,"""Home of the Submarine Force""",US Naval Submarine Base New London,0
+5ac3a76e554299741d48a2be,react,True,1,1608,2121,none,U2,U2,0
+5a7557d75542992d0ec05f68,react,True,1,1911,2005,none,Laurie Metcalf,Laurie Metcalf,0
+5a8d12ca5542994ba4e3dbe2,react,False,1,1553,2554,wrong_final_answer,"Nairobi, Kenya",Dar es Salaam,0
+5ab7f6d35542993667794070,react,True,1,1852,1999,none,Cyclic Defrost,Cyclic Defrost,0
+5ac3d9135542995c82c4ac4c,react,True,1,2212,2479,none,729 at the 2010 census,729,0
+5ae129115542990adbacf722,react,True,1,2023,3206,none,Francis McPeake,Francis McPeake,0
+5a86769c5542994775f60776,react,True,1,1787,2232,none,Slaughterhouse-Five,Slaughterhouse-Five,0
+5ab31864554299233954ff06,react,False,1,1901,2560,wrong_final_answer,strings,Sarod,0
+5a7b1023554299042af8f6c2,react,False,1,1907,2381,wrong_final_answer,Ride a Wild Pony,The Many Adventures of Winnie the Pooh,0
+5ac19f405542991316484b5b,react,True,1,1619,2478,none,dogs,Dog breeds,0
+5ae382ee5542992e3233c430,react,True,1,1808,2222,none,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical realism,0
+5adcdf455542994ed6169c11,react,True,1,1303,1990,none,Royal Air Force,RAF,0
+5ac35a7e554299741d48a257,react,True,1,2254,2151,none,Norwegian language,Norwegian,0
+5ab2659e554299340b5254b2,react,False,1,1468,4294,wrong_final_answer,the Parthian Empire,Sasanian Empire,0
+5adcbb815542994ed6169bde,react,True,1,1506,2084,none,Stone Brewing,Stone Brewing Co.,0
+5a74f8bd5542993748c8976a,react,True,1,1787,2558,none,Tim Cluess,Tim Cluess,0
+5ade25ed5542997c77aded70,react,True,1,1844,3111,none,the Cold War (1947–91),Cold War,0
+5a78ae8b5542990784727730,react,True,1,1539,1849,none,about 115 miles (185 km),115 miles,0
+5ae12a4b55429920d52342df,react,True,1,1913,2188,none,Puli Alam,Puli Alam,0
+5ae22eae554299495565da30,react,True,1,1700,1889,none,310,310,0
+5ab6aa4c55429953192ad359,react,True,1,1783,2151,none,"""Kitty Hawk""",Kitty Hawk,0
+5adf3e835542993a75d26442,react,False,1,1413,3518,wrong_final_answer,Marvel,Nick Fury vs. S.H.I.E.L.D.,0
+5a8ee3a755429917b4a5be02,react,True,1,1149,1920,none,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,0
+5ac0dcf25542996f0d89cc2c,react,True,1,1548,1919,none,Jane Mayer,Jane Mayer,0
+5a7e618155429949594199b0,react,True,1,2068,2237,none,Albany,Albany County,0
+5ab916e155429919ba4e23a4,react,True,1,1185,2017,none,Chiwetel Ejiofor,Chiwetel Ejiofor,0
+5a713b325542994082a3e6b5,react,True,1,1390,2143,none,Agra,Agra,0
+5a87c13f5542996e4f30890c,react,True,1,1692,8637,none,Rome,Rome,0
+5a8843cd5542994846c1ce75,react,False,1,1612,2238,wrong_final_answer,Buffalo,Mwabvi river,0
+5ab90d8955429916710eb0f1,react,True,1,1637,1655,none,Smoothie King Center,Smoothie King Center,0
+5ae788fa55429952e35ea964,react,False,1,1290,1809,wrong_final_answer,extensive use of segues,Jam band sound,0
+5ae1925a554299492dc91b48,react,False,1,1198,2614,wrong_final_answer,Charlotte Carnegie,Lady Charlotte Elliot,0
+5ae1443855429920d5234362,react,True,1,2104,2559,none,World War II,World War II,0
+5ac54c435542993e66e822d1,react,True,1,2141,2279,none,Oklahoma State University,Oklahoma State University,0
+5a7a77425542995eb53be83e,react,True,1,1437,1880,none,Brady Seals,Brady Seals,0
+5a7153d05542994082a3e7dc,react,True,1,1605,2796,none,Nusretiye Mosque,Nusretiye Mosque,0
+5ae361805542992e3233c3c9,react,True,1,2032,2844,none,Georgetown University,Georgetown University,0
+5a72688c5542997f827839b2,react,True,1,1390,2628,none,Turkey,Turkey,0
+5a7ce0ce554299452d57ba92,react,True,1,1817,2286,none,William McKinley,William McKinley,0
+5a83411655429966c78a6b5d,react,True,1,2115,2241,none,Justin Spitzer,Justin Spitzer,0
+5a877dd65542993e715abf79,react,True,1,1404,2245,none,no,No.,0
+5ab6087a554299110f2199be,react,True,1,1919,2078,none,yes,Yes.,0
+5adbd70c55429947ff173843,react,True,1,1281,2059,none,Personal History,Personal History,0
+5a7796e05542992a6e59df0f,react,True,1,1258,1824,none,Netherlands,Netherlands,0
+5abc030e554299642a094bdc,react,False,1,2005,2352,wrong_final_answer,1945 to 1951,Clement Attlee's government,0
+5a7bb7f2554299042af8f7b6,react,True,1,1481,2235,none,Gweilo,Gweilo,0
+5a8b3de95542997f31a41cc3,react,True,1,1713,2567,none,Tian Tan Buddha,1993,0
+5ab3bfd3554299233954ff99,react,True,1,2225,1890,none,Dirk Werner Nowitzki,Dirk Nowitzki,0
+5ab9b7d555429970cfb8eb7a,react,True,1,1420,1850,none,Henry Lau,Henry Lau,0
+5ab6bf6d55429953192ad372,react,True,1,1838,2008,none,no,No,0
+5ae7cb9b5542994a481bbde2,react,False,1,1977,3200,wrong_final_answer,Kalokuokamaile,Kekaʻaniau Laʻanui,0
+5ab1d6545542997061209588,react,True,1,1221,4159,none,Bocelli became completely blind at the age of 12,12 years old,0
+5addcb215542997dc7907033,react,True,1,2555,3384,none,Naomi Elaine Campbell,Naomi Campbell,0
+5ae528ed5542993aec5ec16e,react,True,1,1440,1943,none,Revengers Tragedy,Revengers Tragedy,0
+5a8c7ced5542995e66a4761c,react,True,1,1490,1967,none,entertainment,Entertainment industry,0
+5a72f74a55429901807daf59,react,True,1,1392,1982,none,Rosie O'Donnell,Rosie O'Donnell,0
+5ae1d4e8554299234fd04312,react,True,1,1833,1916,none,"Robert Ian ""Rob"" Sitch",Rob Sitch,0
+5a80aeef5542992097ad301a,react,True,1,1803,1920,none,The Shins,The Shins,0
+5a7f66f155429969796c1a33,react,True,1,1748,2246,none,Denmark–Norway–Sweden,"Denmark, Norway, Sweden",0
+5abbda84554299642a094b5b,react,False,1,1530,2554,wrong_final_answer,2,Mach number,0
+5abe3dc65542993f32c2a0c4,react,True,1,1761,2240,none,8,Channel 8,0
+5ae489ab5542995ad6573d62,react,True,1,1929,1810,none,Mookie Blaylock,Mookie Blaylock,0
+5a7e1b7155429965cec5ea6c,react,True,1,1415,1786,none,Fiat Chrysler Automobiles N.V.,Fiat Chrysler,0
+5a8fae205542997ba9cb32ec,react,False,1,1555,2801,wrong_final_answer,American-Canadian mystery-drama,Mystery-drama,0
+5ae588cb55429960a22e0300,react,True,1,2306,1945,none,Chaerophyllum,Chaerophyllum,0
+5a75e62f5542992d0ec06013,react,True,1,1583,2032,none,Tropicana Casino & Resort,Tropicana Casino & Resort Atlantic City,0
+5ac113e2554299294b21909a,react,True,1,1494,2151,none,"Wildhorn, Bricusse and Cuden","Frank Wildhorn, Leslie Bricusse, Steve Cuden",0
+5a82fe5055429966c78a6ad3,react,True,1,2511,2107,none,evangelical Christian,Evangelical Christianity,0
+5a7e05ba5542995f4f402392,react,True,1,1880,2566,none,The Late Late Show,The Late Late Show,0
+5a7264ed5542990c210a411a,react,True,1,1903,1714,none,Blood and soil,Blood and soil,0
+5a8ed10b5542995085b374a0,react,True,1,1441,2115,none,The Visit,The Visit,0
+5add8f055542990dbb2f7e6d,react,False,1,1752,2960,wrong_final_answer,Rudolf Höss,Kurt Gerstein and Rudolf Höss,0
+5a86ab7755429960ec39b6bf,react,True,1,1334,1934,none,an adventure novel,Adventure,0
+5a7a112a5542990783324e2b,react,False,1,1350,2141,wrong_final_answer,drummer,Metal musicians,0
+5ab870ee5542990e739ec8f6,react,True,1,1405,2092,none,Madeleine L'Engle,Madeleine L'Engle,0
+5a8810485542997e5c09a590,react,True,1,1870,2467,none,1.6 million passengers,over 1.6 million,0
+5a8208ee5542990a1d231f1e,react,True,1,1682,2030,none,dinosaur,A large green dinosaur,0
+5a86399e5542994775f60733,react,True,1,1883,2128,none,Punjabi/Pashtun,Punjabi/Pashtun,0
+5a78e9a2554299148911f995,react,True,1,2218,2800,none,Drillers Stadium,Drillers Stadium,0
+5a84995d5542997b5ce3fee4,react,False,1,1947,1999,wrong_final_answer,Alachua,Alachua County,0
+5ab941c2554299743d22ea88,react,True,1,1597,3840,none,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",C. J. Cherryh,0
+5a8e5f1f5542995a26add4d6,react,True,1,2218,1918,none,Sapsali,Sapsali,0
+5abf1ad15542997ec76fd3c2,react,True,1,1582,2287,none,Marquis de Lafayette,Marquis de Lafayette,0
+5ae5cf625542996de7b71a22,react,True,1,1672,2198,none,University of Texas Longhorns,University of Texas Longhorns,0
+5a7c8ae855429935c91b5207,react,True,1,1473,2230,none,Alexander Porfiryevich Borodin,Alexander Borodin,0
+5a87106555429960ec39b71f,react,True,1,1494,1810,none,Rob Reiner,Rob Reiner,0
+5a7f296f55429934daa2fd10,react,True,1,1507,1867,none,1974,1974,0
+5ae14b5c55429920d52343aa,react,True,1,1943,1959,none,Anderson Silva,Anderson Silva,0
+5a88b3b4554299206df2b336,react,False,1,1610,2128,wrong_final_answer,music,Opera,0
+5add67705542992ae4cec54f,react,True,1,2025,2046,none,Rafael Souza dos Anjos,Rafael dos Anjos,0
+5a875fee5542996e4f3087ab,react,True,1,1637,2087,none,Lysiloma,Lysiloma,0
+5ab2b630554299545a2cfa17,react,True,1,1749,1898,none,yes,Yes.,0
+5a851ba95542997175ce1f81,react,True,1,1648,1857,none,Dallas,Dallas,0
+5ae1d0e8554299234fd0430a,react,True,1,2067,1978,none,Guthred or Guthfrith,Guthred,0
+5ae1ebf95542997283cd22f2,react,True,1,2007,1980,none,Interstate 22,Interstate 22,0
+5a81d0515542990a1d231ed4,react,False,1,1933,2867,wrong_final_answer,"Las Vegas Strip in Paradise, Nevada",Flamingo Las Vegas,0
+5ae35e8c5542990afbd1e120,react,True,1,1507,2142,none,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",Jeff Meldrum,0
+5a87ed5b5542994846c1cdfc,react,True,1,1738,2566,none,GNU GPLv3,GNU GPLv3 license,0
+5abc41315542993a06baf8bb,react,True,1,1182,1884,none,Julie Taymor,Julie Taymor,0
+5a7be1ab5542997c3ec972a9,react,True,1,1722,1963,none,Fortean,Fortean subjects,0
+5a840e395542992ef85e239d,react,True,1,1432,2551,none,no,No.,0
+5ae8167b55429952e35eaa06,react,True,1,1872,2879,none,Battle of the Rosebud,Battle of the Rosebud,0
+5a776a805542993735360269,react,True,1,1917,2110,none,Double Agent,Double Agent,0
+5ab4b9f75542990594ba9ca4,react,True,1,2206,2366,none,People! and The Carnabeats,People! and The Carnabeats,0
+5a78e3b955429974737f78f1,react,True,1,961,2240,none,Sherwood Stewart,Sherwood Stewart,0
+5a851b0d5542997175ce1f7f,react,True,1,1567,2240,none,yes,Yes,0
+5a78b5f7554299148911f95b,react,True,1,2124,2240,none,Todd McFarlane,Todd McFarlane,0
+5ab4304a55429942dd415ec5,react,True,1,1584,1638,none,South America,South America,0
+5a72dcb45542992359bc31af,react,True,1,1706,2294,none,Aloe Vera of America,Aloe Vera of America,0
+5a7e0ed25542991319bc9424,react,True,1,1497,2300,none,"November 1, 2000","November 1, 2000",0
+5ab9e477554299232ef4a25d,react,True,1,1906,2722,none,Woolworth Building,Woolworth Building,0
+5ab900045542991b5579f0c0,react,False,1,1763,2878,wrong_final_answer,"Midtown Manhattan in New York City,","Carnegie Hall, New York City",0
+5ab6e848554299710c8d1faa,react,False,1,2195,2555,wrong_final_answer,"August 19, 1968",1968,0
+5a7dc2495542997cc2c4749a,react,True,1,1627,2562,none,1984 South Asian Games,South Asian Games,0
+5a84e9d35542994c784dda84,react,True,1,1368,1881,none,the Switzerland national team,Switzerland,0
+5a7cfea2554299452d57babe,react,True,1,1444,1958,none,Werner Herzog Eats His Shoe,Werner Herzog Eats His Shoe,0
+5ae497f15542995ad6573db8,react,True,1,1404,1922,none,Distillery,Distillery,0
+5ae2133e554299495565d9e3,react,True,1,1617,2237,none,Kristine Leahy,Kristine Leahy,0
+5abfe1115542997d64295909,react,False,1,1594,2879,wrong_final_answer,Native American,paranormal phenomena,0
+5a8ce55f554299441c6b9f62,react,True,1,2089,2213,none,Tulsa,"Tulsa, Oklahoma",0
+5a7c47c35542990527d55481,react,False,1,1730,2674,wrong_final_answer,Army & Navy Stores,House of Fraser,0
+5ab4107a554299753aec5a2f,react,True,1,1671,2793,none,1961,1961,0
+5a774e415542994aec3b7280,react,True,1,1799,2884,none,Kait Parker,Kait Parker,0
+5abdf06355429976d4830a2d,react,True,1,2075,2645,none,against the feather of truth,Heart weighed against a feather.,0
+5a8ac4dd5542992d82986f76,react,True,1,1556,2786,none,Barnoldswick,Barnoldswick,0
+5a8f503c5542992414482a34,react,True,1,1525,1918,none,English,British,0
+5a8ec55f5542995a26add50c,react,False,1,1442,2533,wrong_final_answer,4145 ft,Black Mountain summit,0
+5ae1338d55429901ffe4ade1,react,True,1,1881,1828,none,the green fairy,la fée verte,0
+5a7bea3d5542996dd594b847,react,True,1,2350,2446,none,Sean Maguire,Sean Maguire,0
+5a7f567e5542992097ad2f22,react,True,1,2193,2465,none,2001,2001,0
+5ac26ac15542992f1f2b38bc,react,True,1,1535,2241,none,Sam Phillips,Sam Phillips,0
+5adbcc085542996e6852523c,react,True,1,1879,2562,none,"poi, Kalua pig, poke, lomi salmon, opihi, haupia","Poi, Kalua pig, poke, lomi salmon, opihi, haupia.",0
+5ae531695542990ba0bbb1fb,react,True,1,1521,1883,none,1945,1945,0
+5ac2cb09554299657fa29066,react,True,1,2005,1884,none,Texas Longhorns men's basketball team,Texas Longhorns,0
+5a82817555429954d2e2eb5a,react,True,1,1661,1987,none,"""Naked Killer""",Naked Killer,0
+5ae34b275542992e3233c371,react,False,1,1134,2240,wrong_final_answer,Outstanding Lighting Design,Tony Award,0
+5a74f5155542993748c89750,react,True,1,1943,1921,none,The Colomac Mine,Colomac Mine,0
+5add0f635542994ed6169c56,react,True,1,1355,1799,none,yes,Yes.,0
+5ab4428c5542990594ba9bda,react,True,1,1711,2359,none,yes,Yes.,0
+5a721a7655429971e9dc9271,react,True,1,1986,1926,none,Christopher Rich,Christopher Rich,0
+5ae532365542992663a4f150,react,True,1,1677,1744,none,2015,2015,0
+5a72f1cf5542994cef4bc414,react,True,1,1478,2027,none,Gary Oldman,Gary Oldman,0
+5a749e1855429979e28829c3,react,True,1,1204,2183,none,Emilio Ángel Sánchez Vicario,Emilio Sánchez,0
+5a8b051255429971feec460e,react,True,1,1537,2225,none,U.S. Senator Pat McCarran,Pat McCarran,0
+5a7616755542992d0ec06028,react,False,1,1654,2688,wrong_final_answer,"Gulfport, Biloxi","Biloxi, Mississippi",0
+5ac0fd56554299012d1db679,react,True,1,1469,2875,none,Missouri,Missouri,0
+5adde73f5542992200553b94,react,False,1,2033,2172,wrong_final_answer,comic,Both are about Spider-Man.,0
+5ab506a05542990594ba9cd6,react,False,1,1303,3021,wrong_final_answer,Sonerila,Scaevola,0
+5a7f57a45542992097ad2f29,react,False,1,1462,2407,wrong_final_answer,"Liberal ""Venstre"" party",Venstre Reform Party,0
+5a8dee2455429917b4a5bce1,react,False,1,2068,2758,wrong_final_answer,Pineapple Express,Milk,0
+5a7cd7f055429909bec7683e,react,True,1,1604,2198,none,Juilliard School,Juilliard School,0
+5a7cb8bc554299452d57b9be,react,True,1,1515,2291,none,"27,000","27,000 spectators",0
+5ab9547755429970cfb8ea6c,react,True,1,1675,2107,none,87,87 parish churches,0
+5a8cfa2e554299585d9e378b,react,True,1,1193,2877,none,professional footballer,Professional footballer,0
+5ab67bd355429954757d32f2,react,True,1,2075,1916,none,New York Giants,New York Giants,0
+5abecdf45542997719eab5d4,react,True,1,1818,2198,none,Polk,Polk County,0
+5a7e37095542995ed0d166d5,react,False,1,1108,2605,wrong_final_answer,Sinclair Hill,Robert Z. Leonard,0
+5a8f18d555429918e830d189,react,True,1,1303,2239,none,Caistor is a town,Caistor,0
+5a7b85ac5542997c3ec971ef,react,True,1,1139,2240,none,Robot Overlords,Robot Overlords,0
+5ae617285542996de7b71b4c,react,True,1,1173,2236,none,South African-born,South African,0
+5ae7247b5542992ae0d163c1,react,True,1,1924,1959,none,"November 10, 2017","November 10, 2017",0
+5ae0ae4555429945ae959419,react,True,1,1438,1929,none,A mermaid,Mermaid,0
+5ae306115542992decbdcdc4,react,False,1,1705,1870,wrong_final_answer,Hormel Foods Corporation,Spam,0
+5ade4fcc5542997c77adeded,react,False,1,1746,2348,wrong_final_answer,"Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",Pim Fortuyn,0
+5abdd08d5542991f6610604c,react,True,1,1709,2297,none,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,0
+5a72abb95542992359bc3162,react,True,1,1756,1889,none,Smith!,Smith!,0
+5a7f54665542992097ad2f1a,react,True,1,1496,1946,none,Bow River and the Elbow River,Bow River and Elbow River,0
+5ae0bc185542993d6555ec29,react,True,1,1632,1752,none,Ben Savage,Ben Savage,0
+5a864d9e5542994775f6073d,react,True,1,1483,1921,none,no,No.,0
+5ae5b25d5542990ba0bbb2bb,react,True,1,1642,2565,none,Christopher Haden-Guest,Christopher Guest,0
+5ae5e62455429929b0807a07,react,True,1,1704,1913,none,Italian,Italian,0
+5ae0120155429925eb1afbfb,react,True,1,1336,2238,none,"My Boss, My Hero","My Boss, My Hero",0
+5abe87cb5542993f32c2a156,react,False,1,1222,2558,wrong_final_answer,state-franchised,National Lottery,0
+5ae2b770554299495565db0f,react,True,1,1346,1930,none,March and April,March and April,0
+5a7af2a455429931da12c998,react,True,1,1683,2553,none,Miami,Miami,0
+5a7af23a55429931da12c994,react,True,1,1929,2401,none,The Suite Life of Zack & Cody,The Suite Life of Zack & Cody,0
+5ab8634e5542990e739ec8de,react,False,1,2023,2392,wrong_final_answer,The Vanguard Group,Period dependency,0
+5a8836445542997e5c09a5a5,react,False,1,2332,3200,wrong_final_answer,public,Private,0
+5ae127c9554299422ee99612,react,True,1,1294,1730,none,Nelson County,Nelson County,0
+5ac194db55429964131be23a,react,True,1,2205,4350,none,Protestantism,Lutheranism,0
+5ab8eabb5542991b5579f03d,react,False,1,1385,3025,wrong_final_answer,Chrysler,Campbell Soup Company,0
+5ab234c65542993be8fa98c6,react,True,1,1548,2151,none,Luca Guadagnino,Luca Guadagnino,0
+5ae524415542992663a4f121,react,True,1,1924,2743,none,"Helsinki, Finland",Helsinki,0
+5a7e42df5542994959419954,react,True,1,1650,2955,none,Ghanaian national team,Ghana national team,0
+5abffc0d5542990832d3a1e2,react,True,1,1897,3779,none,nuclear weapons,Nuclear weapons,0
+5ae6914755429908198fa627,react,False,1,1717,2371,wrong_final_answer,January 2001,January,0
+5ae78f3b554299540e5a5608,react,False,1,1644,3973,wrong_final_answer,CBS,The CW,0
+5a8b46925542995d1e6f133c,react,True,1,1545,2633,none,"August 11, 1946","August 11, 1946",0
+5ab4f7fc5542991779162d43,react,True,1,659,3032,none,Volta,Volta Region,0
+5ae143ed55429920d5234360,reflexion,True,1,1195,2513,none,1755,1755,0
+5abc19705542993a06baf86e,reflexion,True,1,1608,3233,none,Dutch,Dutch,0
+5ac3e0f7554299194317388b,reflexion,True,1,1569,2636,none,Kevin Spacey,Kevin Spacey,0
+5ae518655542993aec5ec139,reflexion,True,1,1633,2273,none,40 members,40 members,0
+5ab985eb554299131ca42360,reflexion,True,1,2056,3623,none,Greyia,Greyia,0
+5a8753d95542994846c1cd63,reflexion,False,3,4269,11793,wrong_final_answer,yes,No,2
+5ab97d0a5542996be202051e,reflexion,True,1,1829,1975,none,John André,John André,0
+5adef1b35542993a75d263af,reflexion,True,1,1346,1909,none,Salma Hayek Pinault,Salma Hayek,0
+5a73b55855429978a71e9086,reflexion,True,1,1985,3705,none,Gatwick Airport,Gatwick Airport,0
+5ae80919554299540e5a56f6,reflexion,True,1,1374,3173,none,The Changing Scottish Landscape,"""The Changing Scottish Landscape""",0
+5ae361605542994393b9e69b,reflexion,False,3,6414,10716,wrong_final_answer,"""Home of the Submarine Force""",US Naval Submarine Base New London,2
+5ac3a76e554299741d48a2be,reflexion,True,1,1604,1727,none,U2,U2,0
+5a7557d75542992d0ec05f68,reflexion,True,1,1912,2258,none,Laurie Metcalf,Laurie Metcalf,0
+5a8d12ca5542994ba4e3dbe2,reflexion,False,3,5336,11820,wrong_final_answer,"Nairobi, Kenya",Dar es Salaam,2
+5ab7f6d35542993667794070,reflexion,True,1,1853,1880,none,Cyclic Defrost,Cyclic Defrost,0
+5ac3d9135542995c82c4ac4c,reflexion,True,1,2213,2032,none,729 at the 2010 census,729,0
+5ae129115542990adbacf722,reflexion,True,1,2024,1849,none,Francis McPeake,Francis McPeake,0
+5a86769c5542994775f60776,reflexion,True,1,1791,2094,none,Slaughterhouse-Five,Slaughterhouse-Five,0
+5ab31864554299233954ff06,reflexion,True,2,4082,6298,none,strings,String instrument,1
+5a7b1023554299042af8f6c2,reflexion,False,3,6351,11228,wrong_final_answer,Ride a Wild Pony,The Many Adventures of Winnie the Pooh,2
+5ac19f405542991316484b5b,reflexion,True,1,1620,2381,none,dogs,Dog breeds,0
+5ae382ee5542992e3233c430,reflexion,True,2,3976,7143,none,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical realism,1
+5adcdf455542994ed6169c11,reflexion,True,1,1302,2335,none,Royal Air Force,RAF,0
+5ac35a7e554299741d48a257,reflexion,True,1,2258,2021,none,Norwegian language,Norwegian,0
+5ab2659e554299340b5254b2,reflexion,False,3,5027,19571,wrong_final_answer,the Parthian Empire,Sasanian Empire,2
+5adcbb815542994ed6169bde,reflexion,True,1,1500,3813,none,Stone Brewing,Stone Brewing Co.,0
+5a74f8bd5542993748c8976a,reflexion,True,1,1788,3874,none,Tim Cluess,Tim Cluess,0
+5ade25ed5542997c77aded70,reflexion,True,1,1845,3999,none,the Cold War (1947–91),Cold War,0
+5a78ae8b5542990784727730,reflexion,True,1,1540,2737,none,about 115 miles (185 km),115 miles,0
+5ae12a4b55429920d52342df,reflexion,True,1,1914,1811,none,Puli Alam,Puli Alam,0
+5ae22eae554299495565da30,reflexion,True,1,1701,2735,none,310,310,0
+5ab6aa4c55429953192ad359,reflexion,True,1,1780,3395,none,"""Kitty Hawk""",Kitty Hawk,0
+5adf3e835542993a75d26442,reflexion,False,3,4965,12468,wrong_final_answer,Marvel,"Nick Fury, Agent of S.H.I.E.L.D.",2
+5a8ee3a755429917b4a5be02,reflexion,True,1,1150,1889,none,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,0
+5ac0dcf25542996f0d89cc2c,reflexion,True,1,1549,1873,none,Jane Mayer,Jane Mayer,0
+5a7e618155429949594199b0,reflexion,True,1,2069,2147,none,Albany,Albany County,0
+5ab916e155429919ba4e23a4,reflexion,True,1,1186,1803,none,Chiwetel Ejiofor,Chiwetel Ejiofor,0
+5a713b325542994082a3e6b5,reflexion,True,1,1389,2120,none,Agra,Agra,0
+5a87c13f5542996e4f30890c,reflexion,True,1,1693,1710,none,Rome,Rome,0
+5a8843cd5542994846c1ce75,reflexion,False,3,5527,11529,wrong_final_answer,Buffalo,Mwabvi river,2
+5ab90d8955429916710eb0f1,reflexion,True,1,1638,2352,none,Smoothie King Center,Smoothie King Center,0
+5ae788fa55429952e35ea964,reflexion,False,3,4516,9072,wrong_final_answer,extensive use of segues,Jam band sound,2
+5ae1925a554299492dc91b48,reflexion,False,3,4300,9843,wrong_final_answer,Charlotte Carnegie,Lady Charlotte Elliot,2
+5ae1443855429920d5234362,reflexion,True,1,2105,1643,none,World War II,World War II,0
+5ac54c435542993e66e822d1,reflexion,True,1,2142,1733,none,Oklahoma State University,Oklahoma State University,0
+5a7a77425542995eb53be83e,reflexion,True,3,5058,8833,none,Brady Seals,Brady Seals,2
+5a7153d05542994082a3e7dc,reflexion,True,1,1606,2692,none,Nusretiye Mosque,Nusretiye Mosque,0
+5ae361805542992e3233c3c9,reflexion,True,1,2033,1710,none,Georgetown University,Georgetown University,0
+5a72688c5542997f827839b2,reflexion,True,1,1391,1550,none,Turkey,Turkey,0
+5a7ce0ce554299452d57ba92,reflexion,True,1,1818,2031,none,William McKinley,William McKinley,0
+5a83411655429966c78a6b5d,reflexion,True,1,2116,1921,none,Justin Spitzer,Justin Spitzer,0
+5a877dd65542993e715abf79,reflexion,True,1,1405,1736,none,no,No.,0
+5ab6087a554299110f2199be,reflexion,True,1,1920,1721,none,yes,Yes.,0
+5adbd70c55429947ff173843,reflexion,True,1,1282,1626,none,Personal History,Personal History,0
+5a7796e05542992a6e59df0f,reflexion,True,1,1259,1648,none,Netherlands,Netherlands,0
+5abc030e554299642a094bdc,reflexion,True,2,4280,5470,none,1945 to 1951,1945 to 1951,1
+5a7bb7f2554299042af8f7b6,reflexion,True,1,1482,1585,none,Gweilo,Gweilo,0
+5a8b3de95542997f31a41cc3,reflexion,True,2,3769,6551,none,Tian Tan Buddha,1993,1
+5ab3bfd3554299233954ff99,reflexion,True,1,2226,1746,none,Dirk Werner Nowitzki,Dirk Nowitzki,0
+5ab9b7d555429970cfb8eb7a,reflexion,True,1,1421,2164,none,Henry Lau,Henry Lau,0
+5ab6bf6d55429953192ad372,reflexion,True,1,1841,1816,none,no,No.,0
+5ae7cb9b5542994a481bbde2,reflexion,False,3,6606,12080,wrong_final_answer,Kalokuokamaile,Kekaʻaniau Laʻanui,2
+5ab1d6545542997061209588,reflexion,True,1,1222,1877,none,Bocelli became completely blind at the age of 12,12 years old,0
+5addcb215542997dc7907033,reflexion,True,1,2557,1843,none,Naomi Elaine Campbell,Naomi Campbell,0
+5ae528ed5542993aec5ec16e,reflexion,True,1,1441,1878,none,Revengers Tragedy,Revengers Tragedy,0
+5a8c7ced5542995e66a4761c,reflexion,True,1,1491,1679,none,entertainment,Entertainment industry,0
+5a72f74a55429901807daf59,reflexion,True,1,1393,1825,none,Rosie O'Donnell,Rosie O'Donnell,0
+5ae1d4e8554299234fd04312,reflexion,True,1,1840,1915,none,"Robert Ian ""Rob"" Sitch",Rob Sitch,0
+5a80aeef5542992097ad301a,reflexion,True,1,1802,1685,none,The Shins,The Shins,0
+5a7f66f155429969796c1a33,reflexion,True,1,1748,2035,none,Denmark–Norway–Sweden,"Denmark, Norway, Sweden",0
+5abbda84554299642a094b5b,reflexion,True,2,3377,5249,none,2,Mach 2,1
+5abe3dc65542993f32c2a0c4,reflexion,True,1,1762,2008,none,8,Channel 8,0
+5ae489ab5542995ad6573d62,reflexion,True,1,1928,1873,none,Mookie Blaylock,Mookie Blaylock,0
+5a7e1b7155429965cec5ea6c,reflexion,True,1,1416,2163,none,Fiat Chrysler Automobiles N.V.,Fiat Chrysler,0
+5a8fae205542997ba9cb32ec,reflexion,False,3,5299,9137,wrong_final_answer,American-Canadian mystery-drama,Mystery-drama,2
+5ae588cb55429960a22e0300,reflexion,True,1,2307,1882,none,Chaerophyllum,Chaerophyllum,0
+5a75e62f5542992d0ec06013,reflexion,True,1,1584,2085,none,Tropicana Casino & Resort,Tropicana Casino & Resort Atlantic City,0
+5ac113e2554299294b21909a,reflexion,True,1,1495,2081,none,"Wildhorn, Bricusse and Cuden","Frank Wildhorn, Leslie Bricusse, Steve Cuden",0
+5a82fe5055429966c78a6ad3,reflexion,True,1,2518,2054,none,evangelical Christian,Evangelical Christianity,0
+5a7e05ba5542995f4f402392,reflexion,True,1,1881,1611,none,The Late Late Show,The Late Late Show,0
+5a7264ed5542990c210a411a,reflexion,True,1,1904,1702,none,Blood and soil,Blood and soil,0
+5a8ed10b5542995085b374a0,reflexion,True,1,1442,2054,none,The Visit,The Visit,0
+5add8f055542990dbb2f7e6d,reflexion,False,3,5936,10332,wrong_final_answer,Rudolf Höss,Kurt Gerstein and Rudolf Höss,2
+5a86ab7755429960ec39b6bf,reflexion,True,1,1335,2163,none,an adventure novel,Adventure,0
+5a7a112a5542990783324e2b,reflexion,True,2,3037,7009,none,drummer,Mark Gaudet: musician; Jan Axel Blomberg: drummer,1
+5ab870ee5542990e739ec8f6,reflexion,True,1,1406,1956,none,Madeleine L'Engle,Madeleine L'Engle,0
+5a8810485542997e5c09a590,reflexion,True,1,1871,1975,none,1.6 million passengers,Over 1.6 million,0
+5a8208ee5542990a1d231f1e,reflexion,True,1,1686,2145,none,dinosaur,A large green dinosaur,0
+5a86399e5542994775f60733,reflexion,True,1,1884,1911,none,Punjabi/Pashtun,Punjabi/Pashtun,0
+5a78e9a2554299148911f995,reflexion,True,1,2219,2324,none,Drillers Stadium,Drillers Stadium,0
+5a84995d5542997b5ce3fee4,reflexion,False,3,6466,10079,wrong_final_answer,Alachua,Alachua County,2
+5ab941c2554299743d22ea88,reflexion,True,1,1598,1961,none,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",C. J. Cherryh,0
+5a8e5f1f5542995a26add4d6,reflexion,True,1,2219,2146,none,Sapsali,Sapsali,0
+5abf1ad15542997ec76fd3c2,reflexion,True,1,1581,1626,none,Marquis de Lafayette,Marquis de Lafayette,0
+5ae5cf625542996de7b71a22,reflexion,True,1,1673,2082,none,University of Texas Longhorns,University of Texas Longhorns,0
+5a7c8ae855429935c91b5207,reflexion,True,1,1474,2148,none,Alexander Porfiryevich Borodin,Alexander Borodin,0
+5a87106555429960ec39b71f,reflexion,True,1,1495,2808,none,Rob Reiner,Rob Reiner,0
+5a7f296f55429934daa2fd10,reflexion,True,1,1508,2263,none,1974,1974,0
+5ae14b5c55429920d52343aa,reflexion,True,1,1944,1774,none,Anderson Silva,Anderson Silva,0
+5a88b3b4554299206df2b336,reflexion,False,3,5490,9728,wrong_final_answer,music,Opera,2
+5add67705542992ae4cec54f,reflexion,True,1,2018,2112,none,Rafael Souza dos Anjos,Rafael Dos Anjos,0
+5a875fee5542996e4f3087ab,reflexion,True,1,1626,2014,none,Lysiloma,Lysiloma,0
+5ab2b630554299545a2cfa17,reflexion,True,1,1750,2262,none,yes,Yes.,0
+5a851ba95542997175ce1f81,reflexion,True,1,1649,2438,none,Dallas,Dallas,0
+5ae1d0e8554299234fd0430a,reflexion,True,1,2075,2817,none,Guthred or Guthfrith,Guthred,0
+5ae1ebf95542997283cd22f2,reflexion,True,1,2008,2419,none,Interstate 22,Interstate 22,0
+5a81d0515542990a1d231ed4,reflexion,False,3,6443,11259,wrong_final_answer,"Las Vegas Strip in Paradise, Nevada",Flamingo Las Vegas,2
+5ae35e8c5542990afbd1e120,reflexion,True,1,1508,1862,none,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",Jeff Meldrum,0
+5a87ed5b5542994846c1cdfc,reflexion,True,1,1739,2237,none,GNU GPLv3,GNU GPLv3 license,0
+5abc41315542993a06baf8bb,reflexion,True,1,1183,1924,none,Julie Taymor,Julie Taymor,0
+5a7be1ab5542997c3ec972a9,reflexion,True,1,1723,2037,none,Fortean,Fortean subjects,0
+5a840e395542992ef85e239d,reflexion,True,1,1433,1762,none,no,No.,0
+5ae8167b55429952e35eaa06,reflexion,True,1,1873,1958,none,Battle of the Rosebud,Battle of the Rosebud,0
+5a776a805542993735360269,reflexion,True,1,1918,2164,none,Double Agent,Double Agent,0
+5ab4b9f75542990594ba9ca4,reflexion,True,1,2207,2307,none,People! and The Carnabeats,People! and The Carnabeats,0
+5a78e3b955429974737f78f1,reflexion,True,1,966,1881,none,Sherwood Stewart,Sherwood Stewart,0
+5a851b0d5542997175ce1f7f,reflexion,True,1,1571,2172,none,yes,Yes.,0
+5a78b5f7554299148911f95b,reflexion,True,1,2125,2396,none,Todd McFarlane,Todd McFarlane,0
+5ab4304a55429942dd415ec5,reflexion,True,1,1585,2824,none,South America,South America,0
+5a72dcb45542992359bc31af,reflexion,True,1,1707,2788,none,Aloe Vera of America,Aloe Vera of America,0
+5a7e0ed25542991319bc9424,reflexion,True,1,1498,2129,none,"November 1, 2000","November 1, 2000",0
+5ab9e477554299232ef4a25d,reflexion,True,1,1907,2043,none,Woolworth Building,Woolworth Building,0
+5ab900045542991b5579f0c0,reflexion,False,3,6026,11818,wrong_final_answer,"Midtown Manhattan in New York City,","Carnegie Hall, New York City",2
+5ab6e848554299710c8d1faa,reflexion,True,2,4685,6200,none,"August 19, 1968","August 19, 1968",1
+5a7dc2495542997cc2c4749a,reflexion,True,1,1625,2204,none,1984 South Asian Games,South Asian Games,0
+5a84e9d35542994c784dda84,reflexion,True,1,1371,2461,none,the Switzerland national team,Switzerland,0
+5a7cfea2554299452d57babe,reflexion,True,1,1443,2024,none,Werner Herzog Eats His Shoe,Werner Herzog Eats His Shoe,0
+5ae497f15542995ad6573db8,reflexion,True,1,1405,1478,none,Distillery,Distillery,0
+5ae2133e554299495565d9e3,reflexion,True,1,1618,2049,none,Kristine Leahy,Kristine Leahy,0
+5abfe1115542997d64295909,reflexion,False,3,5426,8933,wrong_final_answer,Native American,paranormal phenomena,2
+5a8ce55f554299441c6b9f62,reflexion,True,1,2079,1684,none,Tulsa,"Tulsa, Oklahoma",0
+5a7c47c35542990527d55481,reflexion,False,3,5889,9419,wrong_final_answer,Army & Navy Stores,House of Fraser,2
+5ab4107a554299753aec5a2f,reflexion,True,1,1672,1847,none,1961,1961,0
+5a774e415542994aec3b7280,reflexion,True,1,1800,1702,none,Kait Parker,Kait Parker,0
+5abdf06355429976d4830a2d,reflexion,True,1,2076,2341,none,against the feather of truth,Heart weighed against a feather.,0
+5a8ac4dd5542992d82986f76,reflexion,True,1,1557,1744,none,Barnoldswick,Barnoldswick,0
+5a8f503c5542992414482a34,reflexion,True,1,1527,1973,none,English,British,0
+5a8ec55f5542995a26add50c,reflexion,False,3,4932,9617,wrong_final_answer,4145 ft,Black Mountain summit height,2
+5ae1338d55429901ffe4ade1,reflexion,True,1,1880,2635,none,the green fairy,la fée verte,0
+5a7bea3d5542996dd594b847,reflexion,True,1,2353,2855,none,Sean Maguire,Sean Maguire,0
+5a7f567e5542992097ad2f22,reflexion,True,1,2194,2257,none,2001,2001,0
+5ac26ac15542992f1f2b38bc,reflexion,True,1,1536,1918,none,Sam Phillips,Sam Phillips,0
+5adbcc085542996e6852523c,reflexion,True,1,1880,2325,none,"poi, Kalua pig, poke, lomi salmon, opihi, haupia","Poi, Kalua pig, poke, lomi salmon, opihi, haupia.",0
+5ae531695542990ba0bbb1fb,reflexion,True,1,1522,1790,none,1945,1945,0
+5ac2cb09554299657fa29066,reflexion,True,1,2006,1837,none,Texas Longhorns men's basketball team,Texas Longhorns,0
+5a82817555429954d2e2eb5a,reflexion,True,1,1662,1562,none,"""Naked Killer""",Naked Killer,0
+5ae34b275542992e3233c371,reflexion,False,3,4100,9438,wrong_final_answer,Outstanding Lighting Design,Tony Award for Best Lighting Design,2
+5a74f5155542993748c89750,reflexion,True,1,1946,1709,none,The Colomac Mine,Colomac Mine,0
+5add0f635542994ed6169c56,reflexion,True,1,1357,1815,none,yes,Yes.,0
+5ab4428c5542990594ba9bda,reflexion,True,1,1712,1629,none,yes,Yes.,0
+5a721a7655429971e9dc9271,reflexion,True,1,1987,1573,none,Christopher Rich,Christopher Rich,0
+5ae532365542992663a4f150,reflexion,True,1,1678,1756,none,2015,2015,0
+5a72f1cf5542994cef4bc414,reflexion,True,1,1478,2117,none,Gary Oldman,Gary Oldman,0
+5a749e1855429979e28829c3,reflexion,True,1,1205,2201,none,Emilio Ángel Sánchez Vicario,Emilio Sánchez,0
+5a8b051255429971feec460e,reflexion,True,1,1538,1717,none,U.S. Senator Pat McCarran,Pat McCarran,0
+5a7616755542992d0ec06028,reflexion,True,2,3608,5448,none,"Gulfport, Biloxi",Gulfport and Biloxi,1
+5ac0fd56554299012d1db679,reflexion,True,1,1470,1613,none,Missouri,Missouri,0
+5adde73f5542992200553b94,reflexion,False,3,6731,8398,wrong_final_answer,comic,Both are fictional characters.,2
+5ab506a05542990594ba9cd6,reflexion,False,3,4579,9694,wrong_final_answer,Sonerila,Scaevola,2
+5a7f57a45542992097ad2f29,reflexion,False,3,5112,9710,wrong_final_answer,"Liberal ""Venstre"" party",Venstre Reform Party,2
+5a8dee2455429917b4a5bce1,reflexion,False,3,6903,9308,wrong_final_answer,Pineapple Express,Harry Potter,2
+5a7cd7f055429909bec7683e,reflexion,True,1,1605,1589,none,Juilliard School,Juilliard School,0
+5a7cb8bc554299452d57b9be,reflexion,True,1,1516,1669,none,"27,000","27,000 spectators",0
+5ab9547755429970cfb8ea6c,reflexion,True,1,1676,1752,none,87,87 parish churches,0
+5a8cfa2e554299585d9e378b,reflexion,True,1,1194,1845,none,professional footballer,Professional footballer,0
+5ab67bd355429954757d32f2,reflexion,True,1,2076,1592,none,New York Giants,New York Giants,0
+5abecdf45542997719eab5d4,reflexion,True,1,1820,1825,none,Polk,Polk County,0
+5a7e37095542995ed0d166d5,reflexion,True,3,3968,8638,none,Sinclair Hill,Sinclair Hill,2
+5a8f18d555429918e830d189,reflexion,True,1,1304,2108,none,Caistor is a town,Caistor,0
+5a7b85ac5542997c3ec971ef,reflexion,True,1,1140,2411,none,Robot Overlords,Robot Overlords,0
+5ae617285542996de7b71b4c,reflexion,True,2,2675,8325,none,South African-born,South African,1
+5ae7247b5542992ae0d163c1,reflexion,True,1,1925,1973,none,"November 10, 2017","November 10, 2017",0
+5ae0ae4555429945ae959419,reflexion,True,1,1439,1733,none,A mermaid,Mermaid,0
+5ae306115542992decbdcdc4,reflexion,False,3,5768,10631,wrong_final_answer,Hormel Foods Corporation,Spam,2
+5ade4fcc5542997c77adeded,reflexion,False,3,5984,9715,wrong_final_answer,"Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",Pim Fortuyn,2
+5abdd08d5542991f6610604c,reflexion,True,1,1710,1600,none,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,0
+5a72abb95542992359bc3162,reflexion,True,1,1757,2755,none,Smith!,Smith!,0
+5a7f54665542992097ad2f1a,reflexion,True,1,1497,1913,none,Bow River and the Elbow River,Bow River and Elbow River,0
+5ae0bc185542993d6555ec29,reflexion,True,1,1633,2009,none,Ben Savage,Ben Savage,0
+5a864d9e5542994775f6073d,reflexion,True,1,1484,2231,none,no,No.,0
+5ae5b25d5542990ba0bbb2bb,reflexion,True,1,1643,2037,none,Christopher Haden-Guest,Christopher Guest,0
+5ae5e62455429929b0807a07,reflexion,True,1,1705,1856,none,Italian,Italian,0
+5ae0120155429925eb1afbfb,reflexion,True,1,1337,2221,none,"My Boss, My Hero","My Boss, My Hero",0
+5abe87cb5542993f32c2a156,reflexion,False,3,4380,10080,wrong_final_answer,state-franchised,National Lottery,2
+5ae2b770554299495565db0f,reflexion,True,1,1347,2067,none,March and April,March and April,0
+5a7af2a455429931da12c998,reflexion,True,1,1684,2120,none,Miami,Miami,0
+5a7af23a55429931da12c994,reflexion,True,1,1930,2374,none,The Suite Life of Zack & Cody,The Suite Life of Zack & Cody,0
+5ab8634e5542990e739ec8de,reflexion,False,3,6709,9285,wrong_final_answer,The Vanguard Group,Period dependent,2
+5a8836445542997e5c09a5a5,reflexion,False,3,7598,10076,wrong_final_answer,public,Private,2
+5ae127c9554299422ee99612,reflexion,True,2,2911,6299,none,Nelson County,Nelson County,1
+5ac194db55429964131be23a,reflexion,True,1,2206,1777,none,Protestantism,Lutheranism,0
+5ab8eabb5542991b5579f03d,reflexion,False,3,4824,10317,wrong_final_answer,Chrysler,Campbell Soup Company,2
+5ab234c65542993be8fa98c6,reflexion,True,1,1547,2306,none,Luca Guadagnino,Luca Guadagnino,0
+5ae524415542992663a4f121,reflexion,True,1,1925,2367,none,"Helsinki, Finland",Helsinki,0
+5a7e42df5542994959419954,reflexion,True,1,1651,1922,none,Ghanaian national team,Ghana national team,0
+5abffc0d5542990832d3a1e2,reflexion,True,1,1897,2032,none,nuclear weapons,Nuclear weapons,0
+5ae6914755429908198fa627,reflexion,False,3,5781,9451,wrong_final_answer,January 2001,January,2
+5ae78f3b554299540e5a5608,reflexion,False,3,5537,8701,wrong_final_answer,CBS,The CW,2
+5a8b46925542995d1e6f133c,reflexion,True,1,1546,1565,none,"August 11, 1946","August 11, 1946",0
+5ab4f7fc5542991779162d43,reflexion,True,1,655,1710,none,Volta,Volta Region,0

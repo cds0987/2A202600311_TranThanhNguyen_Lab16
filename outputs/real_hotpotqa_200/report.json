@@ -1,0 +1,4055 @@
+{
+  "meta": {
+    "dataset": "hotpot_hf_200.json",
+    "mode": "real",
+    "num_records": 400,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 200,
+      "em": 0.805,
+      "avg_attempts": 1,
+      "avg_token_estimate": 1678.78,
+      "avg_latency_ms": 2359.69
+    },
+    "reflexion": {
+      "count": 200,
+      "em": 0.84,
+      "avg_attempts": 1.39,
+      "avg_token_estimate": 2443.65,
+      "avg_latency_ms": 3720.8
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.035,
+      "attempts_abs": 0.39,
+      "tokens_abs": 764.87,
+      "latency_abs": 1361.11
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 161,
+      "wrong_final_answer": 39
+    },
+    "reflexion": {
+      "none": 168,
+      "wrong_final_answer": 32
+    },
+    "overall": {
+      "none": 329,
+      "wrong_final_answer": 71
+    }
+  },
+  "examples": [
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "agent_type": "react",
+      "gold_answer": "1755",
+      "predicted_answer": "1755",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "agent_type": "react",
+      "gold_answer": "Dutch",
+      "predicted_answer": "Dutch",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac3e0f7554299194317388b",
+      "agent_type": "react",
+      "gold_answer": "Kevin Spacey",
+      "predicted_answer": "Kevin Spacey",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae518655542993aec5ec139",
+      "agent_type": "react",
+      "gold_answer": "40 members",
+      "predicted_answer": "40 members",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab985eb554299131ca42360",
+      "agent_type": "react",
+      "gold_answer": "Greyia",
+      "predicted_answer": "Greyia",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8753d95542994846c1cd63",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "No",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab97d0a5542996be202051e",
+      "agent_type": "react",
+      "gold_answer": "John Andr\u00e9",
+      "predicted_answer": "John Andr\u00e9",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adef1b35542993a75d263af",
+      "agent_type": "react",
+      "gold_answer": "Salma Hayek Pinault",
+      "predicted_answer": "Salma Hayek",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a73b55855429978a71e9086",
+      "agent_type": "react",
+      "gold_answer": "Gatwick Airport",
+      "predicted_answer": "Gatwick Airport",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae80919554299540e5a56f6",
+      "agent_type": "react",
+      "gold_answer": "The Changing Scottish Landscape",
+      "predicted_answer": "\"The Changing Scottish Landscape\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae361605542994393b9e69b",
+      "agent_type": "react",
+      "gold_answer": "\"Home of the Submarine Force\"",
+      "predicted_answer": "US Naval Submarine Base New London",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac3a76e554299741d48a2be",
+      "agent_type": "react",
+      "gold_answer": "U2",
+      "predicted_answer": "U2",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7557d75542992d0ec05f68",
+      "agent_type": "react",
+      "gold_answer": "Laurie Metcalf",
+      "predicted_answer": "Laurie Metcalf",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8d12ca5542994ba4e3dbe2",
+      "agent_type": "react",
+      "gold_answer": "Nairobi, Kenya",
+      "predicted_answer": "Dar es Salaam",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab7f6d35542993667794070",
+      "agent_type": "react",
+      "gold_answer": "Cyclic Defrost",
+      "predicted_answer": "Cyclic Defrost",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac3d9135542995c82c4ac4c",
+      "agent_type": "react",
+      "gold_answer": "729 at the 2010 census",
+      "predicted_answer": "729",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae129115542990adbacf722",
+      "agent_type": "react",
+      "gold_answer": "Francis McPeake",
+      "predicted_answer": "Francis McPeake",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a86769c5542994775f60776",
+      "agent_type": "react",
+      "gold_answer": "Slaughterhouse-Five",
+      "predicted_answer": "Slaughterhouse-Five",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab31864554299233954ff06",
+      "agent_type": "react",
+      "gold_answer": "strings",
+      "predicted_answer": "Sarod",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "agent_type": "react",
+      "gold_answer": "Ride a Wild Pony",
+      "predicted_answer": "The Many Adventures of Winnie the Pooh",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac19f405542991316484b5b",
+      "agent_type": "react",
+      "gold_answer": "dogs",
+      "predicted_answer": "Dog breeds",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae382ee5542992e3233c430",
+      "agent_type": "react",
+      "gold_answer": "Modern thinkers associated with classical realism are Carl von Clausewitz",
+      "predicted_answer": "Classical realism",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adcdf455542994ed6169c11",
+      "agent_type": "react",
+      "gold_answer": "Royal Air Force",
+      "predicted_answer": "RAF",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac35a7e554299741d48a257",
+      "agent_type": "react",
+      "gold_answer": "Norwegian language",
+      "predicted_answer": "Norwegian",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab2659e554299340b5254b2",
+      "agent_type": "react",
+      "gold_answer": "the Parthian Empire",
+      "predicted_answer": "Sasanian Empire",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adcbb815542994ed6169bde",
+      "agent_type": "react",
+      "gold_answer": "Stone Brewing",
+      "predicted_answer": "Stone Brewing Co.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a74f8bd5542993748c8976a",
+      "agent_type": "react",
+      "gold_answer": "Tim Cluess",
+      "predicted_answer": "Tim Cluess",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ade25ed5542997c77aded70",
+      "agent_type": "react",
+      "gold_answer": "the Cold War (1947\u201391)",
+      "predicted_answer": "Cold War",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78ae8b5542990784727730",
+      "agent_type": "react",
+      "gold_answer": "about 115 miles (185 km)",
+      "predicted_answer": "115 miles",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae12a4b55429920d52342df",
+      "agent_type": "react",
+      "gold_answer": "Puli Alam",
+      "predicted_answer": "Puli Alam",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae22eae554299495565da30",
+      "agent_type": "react",
+      "gold_answer": "310",
+      "predicted_answer": "310",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6aa4c55429953192ad359",
+      "agent_type": "react",
+      "gold_answer": "\"Kitty Hawk\"",
+      "predicted_answer": "Kitty Hawk",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adf3e835542993a75d26442",
+      "agent_type": "react",
+      "gold_answer": "Marvel",
+      "predicted_answer": "Nick Fury vs. S.H.I.E.L.D.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ee3a755429917b4a5be02",
+      "agent_type": "react",
+      "gold_answer": "Harry Lillis \"Bing\" Crosby Jr.",
+      "predicted_answer": "Bing Crosby",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac0dcf25542996f0d89cc2c",
+      "agent_type": "react",
+      "gold_answer": "Jane Mayer",
+      "predicted_answer": "Jane Mayer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e618155429949594199b0",
+      "agent_type": "react",
+      "gold_answer": "Albany",
+      "predicted_answer": "Albany County",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab916e155429919ba4e23a4",
+      "agent_type": "react",
+      "gold_answer": "Chiwetel Ejiofor",
+      "predicted_answer": "Chiwetel Ejiofor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a713b325542994082a3e6b5",
+      "agent_type": "react",
+      "gold_answer": "Agra",
+      "predicted_answer": "Agra",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87c13f5542996e4f30890c",
+      "agent_type": "react",
+      "gold_answer": "Rome",
+      "predicted_answer": "Rome",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8843cd5542994846c1ce75",
+      "agent_type": "react",
+      "gold_answer": "Buffalo",
+      "predicted_answer": "Mwabvi river",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab90d8955429916710eb0f1",
+      "agent_type": "react",
+      "gold_answer": "Smoothie King Center",
+      "predicted_answer": "Smoothie King Center",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae788fa55429952e35ea964",
+      "agent_type": "react",
+      "gold_answer": "extensive use of segues",
+      "predicted_answer": "Jam band sound",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1925a554299492dc91b48",
+      "agent_type": "react",
+      "gold_answer": "Charlotte Carnegie",
+      "predicted_answer": "Lady Charlotte Elliot",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1443855429920d5234362",
+      "agent_type": "react",
+      "gold_answer": "World War II",
+      "predicted_answer": "World War II",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac54c435542993e66e822d1",
+      "agent_type": "react",
+      "gold_answer": "Oklahoma State University",
+      "predicted_answer": "Oklahoma State University",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7a77425542995eb53be83e",
+      "agent_type": "react",
+      "gold_answer": "Brady Seals",
+      "predicted_answer": "Brady Seals",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7153d05542994082a3e7dc",
+      "agent_type": "react",
+      "gold_answer": "Nusretiye Mosque",
+      "predicted_answer": "Nusretiye Mosque",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae361805542992e3233c3c9",
+      "agent_type": "react",
+      "gold_answer": "Georgetown University",
+      "predicted_answer": "Georgetown University",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72688c5542997f827839b2",
+      "agent_type": "react",
+      "gold_answer": "Turkey",
+      "predicted_answer": "Turkey",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7ce0ce554299452d57ba92",
+      "agent_type": "react",
+      "gold_answer": "William McKinley",
+      "predicted_answer": "William McKinley",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a83411655429966c78a6b5d",
+      "agent_type": "react",
+      "gold_answer": "Justin Spitzer",
+      "predicted_answer": "Justin Spitzer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a877dd65542993e715abf79",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6087a554299110f2199be",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adbd70c55429947ff173843",
+      "agent_type": "react",
+      "gold_answer": "Personal History",
+      "predicted_answer": "Personal History",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7796e05542992a6e59df0f",
+      "agent_type": "react",
+      "gold_answer": "Netherlands",
+      "predicted_answer": "Netherlands",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc030e554299642a094bdc",
+      "agent_type": "react",
+      "gold_answer": "1945 to 1951",
+      "predicted_answer": "Clement Attlee's government",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7bb7f2554299042af8f7b6",
+      "agent_type": "react",
+      "gold_answer": "Gweilo",
+      "predicted_answer": "Gweilo",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8b3de95542997f31a41cc3",
+      "agent_type": "react",
+      "gold_answer": "Tian Tan Buddha",
+      "predicted_answer": "1993",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab3bfd3554299233954ff99",
+      "agent_type": "react",
+      "gold_answer": "Dirk Werner Nowitzki",
+      "predicted_answer": "Dirk Nowitzki",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9b7d555429970cfb8eb7a",
+      "agent_type": "react",
+      "gold_answer": "Henry Lau",
+      "predicted_answer": "Henry Lau",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6bf6d55429953192ad372",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae7cb9b5542994a481bbde2",
+      "agent_type": "react",
+      "gold_answer": "Kalokuokamaile",
+      "predicted_answer": "Keka\u02bbaniau La\u02bbanui",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab1d6545542997061209588",
+      "agent_type": "react",
+      "gold_answer": "Bocelli became completely blind at the age of 12",
+      "predicted_answer": "12 years old",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5addcb215542997dc7907033",
+      "agent_type": "react",
+      "gold_answer": "Naomi Elaine Campbell",
+      "predicted_answer": "Naomi Campbell",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae528ed5542993aec5ec16e",
+      "agent_type": "react",
+      "gold_answer": "Revengers Tragedy",
+      "predicted_answer": "Revengers Tragedy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8c7ced5542995e66a4761c",
+      "agent_type": "react",
+      "gold_answer": "entertainment",
+      "predicted_answer": "Entertainment industry",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72f74a55429901807daf59",
+      "agent_type": "react",
+      "gold_answer": "Rosie O'Donnell",
+      "predicted_answer": "Rosie O'Donnell",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1d4e8554299234fd04312",
+      "agent_type": "react",
+      "gold_answer": "Robert Ian \"Rob\" Sitch",
+      "predicted_answer": "Rob Sitch",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a80aeef5542992097ad301a",
+      "agent_type": "react",
+      "gold_answer": "The Shins",
+      "predicted_answer": "The Shins",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f66f155429969796c1a33",
+      "agent_type": "react",
+      "gold_answer": "Denmark\u2013Norway\u2013Sweden",
+      "predicted_answer": "Denmark, Norway, Sweden",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abbda84554299642a094b5b",
+      "agent_type": "react",
+      "gold_answer": "2",
+      "predicted_answer": "Mach number",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abe3dc65542993f32c2a0c4",
+      "agent_type": "react",
+      "gold_answer": "8",
+      "predicted_answer": "Channel 8",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae489ab5542995ad6573d62",
+      "agent_type": "react",
+      "gold_answer": "Mookie Blaylock",
+      "predicted_answer": "Mookie Blaylock",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e1b7155429965cec5ea6c",
+      "agent_type": "react",
+      "gold_answer": "Fiat Chrysler Automobiles N.V.",
+      "predicted_answer": "Fiat Chrysler",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8fae205542997ba9cb32ec",
+      "agent_type": "react",
+      "gold_answer": "American-Canadian mystery-drama",
+      "predicted_answer": "Mystery-drama",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae588cb55429960a22e0300",
+      "agent_type": "react",
+      "gold_answer": "Chaerophyllum",
+      "predicted_answer": "Chaerophyllum",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a75e62f5542992d0ec06013",
+      "agent_type": "react",
+      "gold_answer": "Tropicana Casino & Resort",
+      "predicted_answer": "Tropicana Casino & Resort Atlantic City",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac113e2554299294b21909a",
+      "agent_type": "react",
+      "gold_answer": "Wildhorn, Bricusse and Cuden",
+      "predicted_answer": "Frank Wildhorn, Leslie Bricusse, Steve Cuden",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a82fe5055429966c78a6ad3",
+      "agent_type": "react",
+      "gold_answer": "evangelical Christian",
+      "predicted_answer": "Evangelical Christianity",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e05ba5542995f4f402392",
+      "agent_type": "react",
+      "gold_answer": "The Late Late Show",
+      "predicted_answer": "The Late Late Show",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7264ed5542990c210a411a",
+      "agent_type": "react",
+      "gold_answer": "Blood and soil",
+      "predicted_answer": "Blood and soil",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ed10b5542995085b374a0",
+      "agent_type": "react",
+      "gold_answer": "The Visit",
+      "predicted_answer": "The Visit",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5add8f055542990dbb2f7e6d",
+      "agent_type": "react",
+      "gold_answer": "Rudolf H\u00f6ss",
+      "predicted_answer": "Kurt Gerstein and Rudolf H\u00f6ss",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a86ab7755429960ec39b6bf",
+      "agent_type": "react",
+      "gold_answer": "an adventure novel",
+      "predicted_answer": "Adventure",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7a112a5542990783324e2b",
+      "agent_type": "react",
+      "gold_answer": "drummer",
+      "predicted_answer": "Metal musicians",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab870ee5542990e739ec8f6",
+      "agent_type": "react",
+      "gold_answer": "Madeleine L'Engle",
+      "predicted_answer": "Madeleine L'Engle",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8810485542997e5c09a590",
+      "agent_type": "react",
+      "gold_answer": "1.6 million passengers",
+      "predicted_answer": "over 1.6 million",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8208ee5542990a1d231f1e",
+      "agent_type": "react",
+      "gold_answer": "dinosaur",
+      "predicted_answer": "A large green dinosaur",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a86399e5542994775f60733",
+      "agent_type": "react",
+      "gold_answer": "Punjabi/Pashtun",
+      "predicted_answer": "Punjabi/Pashtun",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78e9a2554299148911f995",
+      "agent_type": "react",
+      "gold_answer": "Drillers Stadium",
+      "predicted_answer": "Drillers Stadium",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a84995d5542997b5ce3fee4",
+      "agent_type": "react",
+      "gold_answer": "Alachua",
+      "predicted_answer": "Alachua County",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab941c2554299743d22ea88",
+      "agent_type": "react",
+      "gold_answer": "Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",
+      "predicted_answer": "C. J. Cherryh",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8e5f1f5542995a26add4d6",
+      "agent_type": "react",
+      "gold_answer": "Sapsali",
+      "predicted_answer": "Sapsali",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abf1ad15542997ec76fd3c2",
+      "agent_type": "react",
+      "gold_answer": "Marquis de Lafayette",
+      "predicted_answer": "Marquis de Lafayette",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5cf625542996de7b71a22",
+      "agent_type": "react",
+      "gold_answer": "University of Texas Longhorns",
+      "predicted_answer": "University of Texas Longhorns",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7c8ae855429935c91b5207",
+      "agent_type": "react",
+      "gold_answer": "Alexander Porfiryevich Borodin",
+      "predicted_answer": "Alexander Borodin",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87106555429960ec39b71f",
+      "agent_type": "react",
+      "gold_answer": "Rob Reiner",
+      "predicted_answer": "Rob Reiner",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f296f55429934daa2fd10",
+      "agent_type": "react",
+      "gold_answer": "1974",
+      "predicted_answer": "1974",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae14b5c55429920d52343aa",
+      "agent_type": "react",
+      "gold_answer": "Anderson Silva",
+      "predicted_answer": "Anderson Silva",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a88b3b4554299206df2b336",
+      "agent_type": "react",
+      "gold_answer": "music",
+      "predicted_answer": "Opera",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5add67705542992ae4cec54f",
+      "agent_type": "react",
+      "gold_answer": "Rafael Souza dos Anjos",
+      "predicted_answer": "Rafael dos Anjos",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a875fee5542996e4f3087ab",
+      "agent_type": "react",
+      "gold_answer": "Lysiloma",
+      "predicted_answer": "Lysiloma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab2b630554299545a2cfa17",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a851ba95542997175ce1f81",
+      "agent_type": "react",
+      "gold_answer": "Dallas",
+      "predicted_answer": "Dallas",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1d0e8554299234fd0430a",
+      "agent_type": "react",
+      "gold_answer": "Guthred or Guthfrith",
+      "predicted_answer": "Guthred",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1ebf95542997283cd22f2",
+      "agent_type": "react",
+      "gold_answer": "Interstate 22",
+      "predicted_answer": "Interstate 22",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a81d0515542990a1d231ed4",
+      "agent_type": "react",
+      "gold_answer": "Las Vegas Strip in Paradise, Nevada",
+      "predicted_answer": "Flamingo Las Vegas",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae35e8c5542990afbd1e120",
+      "agent_type": "react",
+      "gold_answer": "Don Jeffrey \"Jeff\" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",
+      "predicted_answer": "Jeff Meldrum",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87ed5b5542994846c1cdfc",
+      "agent_type": "react",
+      "gold_answer": "GNU GPLv3",
+      "predicted_answer": "GNU GPLv3 license",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc41315542993a06baf8bb",
+      "agent_type": "react",
+      "gold_answer": "Julie Taymor",
+      "predicted_answer": "Julie Taymor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7be1ab5542997c3ec972a9",
+      "agent_type": "react",
+      "gold_answer": "Fortean",
+      "predicted_answer": "Fortean subjects",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a840e395542992ef85e239d",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae8167b55429952e35eaa06",
+      "agent_type": "react",
+      "gold_answer": "Battle of the Rosebud",
+      "predicted_answer": "Battle of the Rosebud",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a776a805542993735360269",
+      "agent_type": "react",
+      "gold_answer": "Double Agent",
+      "predicted_answer": "Double Agent",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4b9f75542990594ba9ca4",
+      "agent_type": "react",
+      "gold_answer": "People! and The Carnabeats",
+      "predicted_answer": "People! and The Carnabeats",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78e3b955429974737f78f1",
+      "agent_type": "react",
+      "gold_answer": "Sherwood Stewart",
+      "predicted_answer": "Sherwood Stewart",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a851b0d5542997175ce1f7f",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78b5f7554299148911f95b",
+      "agent_type": "react",
+      "gold_answer": "Todd McFarlane",
+      "predicted_answer": "Todd McFarlane",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4304a55429942dd415ec5",
+      "agent_type": "react",
+      "gold_answer": "South America",
+      "predicted_answer": "South America",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72dcb45542992359bc31af",
+      "agent_type": "react",
+      "gold_answer": "Aloe Vera of America",
+      "predicted_answer": "Aloe Vera of America",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e0ed25542991319bc9424",
+      "agent_type": "react",
+      "gold_answer": "November 1, 2000",
+      "predicted_answer": "November 1, 2000",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9e477554299232ef4a25d",
+      "agent_type": "react",
+      "gold_answer": "Woolworth Building",
+      "predicted_answer": "Woolworth Building",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab900045542991b5579f0c0",
+      "agent_type": "react",
+      "gold_answer": "Midtown Manhattan in New York City,",
+      "predicted_answer": "Carnegie Hall, New York City",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6e848554299710c8d1faa",
+      "agent_type": "react",
+      "gold_answer": "August 19, 1968",
+      "predicted_answer": "1968",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7dc2495542997cc2c4749a",
+      "agent_type": "react",
+      "gold_answer": "1984 South Asian Games",
+      "predicted_answer": "South Asian Games",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a84e9d35542994c784dda84",
+      "agent_type": "react",
+      "gold_answer": "the Switzerland national team",
+      "predicted_answer": "Switzerland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7cfea2554299452d57babe",
+      "agent_type": "react",
+      "gold_answer": "Werner Herzog Eats His Shoe",
+      "predicted_answer": "Werner Herzog Eats His Shoe",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae497f15542995ad6573db8",
+      "agent_type": "react",
+      "gold_answer": "Distillery",
+      "predicted_answer": "Distillery",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae2133e554299495565d9e3",
+      "agent_type": "react",
+      "gold_answer": "Kristine Leahy",
+      "predicted_answer": "Kristine Leahy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abfe1115542997d64295909",
+      "agent_type": "react",
+      "gold_answer": "Native American",
+      "predicted_answer": "paranormal phenomena",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ce55f554299441c6b9f62",
+      "agent_type": "react",
+      "gold_answer": "Tulsa",
+      "predicted_answer": "Tulsa, Oklahoma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7c47c35542990527d55481",
+      "agent_type": "react",
+      "gold_answer": "Army & Navy Stores",
+      "predicted_answer": "House of Fraser",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4107a554299753aec5a2f",
+      "agent_type": "react",
+      "gold_answer": "1961",
+      "predicted_answer": "1961",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a774e415542994aec3b7280",
+      "agent_type": "react",
+      "gold_answer": "Kait Parker",
+      "predicted_answer": "Kait Parker",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abdf06355429976d4830a2d",
+      "agent_type": "react",
+      "gold_answer": "against the feather of truth",
+      "predicted_answer": "Heart weighed against a feather.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ac4dd5542992d82986f76",
+      "agent_type": "react",
+      "gold_answer": "Barnoldswick",
+      "predicted_answer": "Barnoldswick",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8f503c5542992414482a34",
+      "agent_type": "react",
+      "gold_answer": "English",
+      "predicted_answer": "British",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ec55f5542995a26add50c",
+      "agent_type": "react",
+      "gold_answer": "4145 ft",
+      "predicted_answer": "Black Mountain summit",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1338d55429901ffe4ade1",
+      "agent_type": "react",
+      "gold_answer": "the green fairy",
+      "predicted_answer": "la f\u00e9e verte",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7bea3d5542996dd594b847",
+      "agent_type": "react",
+      "gold_answer": "Sean Maguire",
+      "predicted_answer": "Sean Maguire",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f567e5542992097ad2f22",
+      "agent_type": "react",
+      "gold_answer": "2001",
+      "predicted_answer": "2001",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac26ac15542992f1f2b38bc",
+      "agent_type": "react",
+      "gold_answer": "Sam Phillips",
+      "predicted_answer": "Sam Phillips",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adbcc085542996e6852523c",
+      "agent_type": "react",
+      "gold_answer": "poi, Kalua pig, poke, lomi salmon, opihi, haupia",
+      "predicted_answer": "Poi, Kalua pig, poke, lomi salmon, opihi, haupia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae531695542990ba0bbb1fb",
+      "agent_type": "react",
+      "gold_answer": "1945",
+      "predicted_answer": "1945",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac2cb09554299657fa29066",
+      "agent_type": "react",
+      "gold_answer": "Texas Longhorns men's basketball team",
+      "predicted_answer": "Texas Longhorns",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a82817555429954d2e2eb5a",
+      "agent_type": "react",
+      "gold_answer": "\"Naked Killer\"",
+      "predicted_answer": "Naked Killer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae34b275542992e3233c371",
+      "agent_type": "react",
+      "gold_answer": "Outstanding Lighting Design",
+      "predicted_answer": "Tony Award",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "agent_type": "react",
+      "gold_answer": "The Colomac Mine",
+      "predicted_answer": "Colomac Mine",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5add0f635542994ed6169c56",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4428c5542990594ba9bda",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a721a7655429971e9dc9271",
+      "agent_type": "react",
+      "gold_answer": "Christopher Rich",
+      "predicted_answer": "Christopher Rich",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae532365542992663a4f150",
+      "agent_type": "react",
+      "gold_answer": "2015",
+      "predicted_answer": "2015",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72f1cf5542994cef4bc414",
+      "agent_type": "react",
+      "gold_answer": "Gary Oldman",
+      "predicted_answer": "Gary Oldman",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a749e1855429979e28829c3",
+      "agent_type": "react",
+      "gold_answer": "Emilio \u00c1ngel S\u00e1nchez Vicario",
+      "predicted_answer": "Emilio S\u00e1nchez",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8b051255429971feec460e",
+      "agent_type": "react",
+      "gold_answer": "U.S. Senator Pat McCarran",
+      "predicted_answer": "Pat McCarran",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7616755542992d0ec06028",
+      "agent_type": "react",
+      "gold_answer": "Gulfport, Biloxi",
+      "predicted_answer": "Biloxi, Mississippi",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac0fd56554299012d1db679",
+      "agent_type": "react",
+      "gold_answer": "Missouri",
+      "predicted_answer": "Missouri",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adde73f5542992200553b94",
+      "agent_type": "react",
+      "gold_answer": "comic",
+      "predicted_answer": "Both are about Spider-Man.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab506a05542990594ba9cd6",
+      "agent_type": "react",
+      "gold_answer": "Sonerila",
+      "predicted_answer": "Scaevola",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f57a45542992097ad2f29",
+      "agent_type": "react",
+      "gold_answer": "Liberal \"Venstre\" party",
+      "predicted_answer": "Venstre Reform Party",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8dee2455429917b4a5bce1",
+      "agent_type": "react",
+      "gold_answer": "Pineapple Express",
+      "predicted_answer": "Milk",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7cd7f055429909bec7683e",
+      "agent_type": "react",
+      "gold_answer": "Juilliard School",
+      "predicted_answer": "Juilliard School",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7cb8bc554299452d57b9be",
+      "agent_type": "react",
+      "gold_answer": "27,000",
+      "predicted_answer": "27,000 spectators",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "agent_type": "react",
+      "gold_answer": "87",
+      "predicted_answer": "87 parish churches",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8cfa2e554299585d9e378b",
+      "agent_type": "react",
+      "gold_answer": "professional footballer",
+      "predicted_answer": "Professional footballer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab67bd355429954757d32f2",
+      "agent_type": "react",
+      "gold_answer": "New York Giants",
+      "predicted_answer": "New York Giants",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abecdf45542997719eab5d4",
+      "agent_type": "react",
+      "gold_answer": "Polk",
+      "predicted_answer": "Polk County",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e37095542995ed0d166d5",
+      "agent_type": "react",
+      "gold_answer": "Sinclair Hill",
+      "predicted_answer": "Robert Z. Leonard",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8f18d555429918e830d189",
+      "agent_type": "react",
+      "gold_answer": "Caistor is a town",
+      "predicted_answer": "Caistor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7b85ac5542997c3ec971ef",
+      "agent_type": "react",
+      "gold_answer": "Robot Overlords",
+      "predicted_answer": "Robot Overlords",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae617285542996de7b71b4c",
+      "agent_type": "react",
+      "gold_answer": "South African-born",
+      "predicted_answer": "South African",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae7247b5542992ae0d163c1",
+      "agent_type": "react",
+      "gold_answer": "November 10, 2017",
+      "predicted_answer": "November 10, 2017",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0ae4555429945ae959419",
+      "agent_type": "react",
+      "gold_answer": "A mermaid",
+      "predicted_answer": "Mermaid",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae306115542992decbdcdc4",
+      "agent_type": "react",
+      "gold_answer": "Hormel Foods Corporation",
+      "predicted_answer": "Spam",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ade4fcc5542997c77adeded",
+      "agent_type": "react",
+      "gold_answer": "Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",
+      "predicted_answer": "Pim Fortuyn",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abdd08d5542991f6610604c",
+      "agent_type": "react",
+      "gold_answer": "Guardians of the Galaxy Vol. 2",
+      "predicted_answer": "Guardians of the Galaxy Vol. 2",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72abb95542992359bc3162",
+      "agent_type": "react",
+      "gold_answer": "Smith!",
+      "predicted_answer": "Smith!",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f54665542992097ad2f1a",
+      "agent_type": "react",
+      "gold_answer": "Bow River and the Elbow River",
+      "predicted_answer": "Bow River and Elbow River",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0bc185542993d6555ec29",
+      "agent_type": "react",
+      "gold_answer": "Ben Savage",
+      "predicted_answer": "Ben Savage",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a864d9e5542994775f6073d",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5b25d5542990ba0bbb2bb",
+      "agent_type": "react",
+      "gold_answer": "Christopher Haden-Guest",
+      "predicted_answer": "Christopher Guest",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5e62455429929b0807a07",
+      "agent_type": "react",
+      "gold_answer": "Italian",
+      "predicted_answer": "Italian",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "agent_type": "react",
+      "gold_answer": "My Boss, My Hero",
+      "predicted_answer": "My Boss, My Hero",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abe87cb5542993f32c2a156",
+      "agent_type": "react",
+      "gold_answer": "state-franchised",
+      "predicted_answer": "National Lottery",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae2b770554299495565db0f",
+      "agent_type": "react",
+      "gold_answer": "March and April",
+      "predicted_answer": "March and April",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7af2a455429931da12c998",
+      "agent_type": "react",
+      "gold_answer": "Miami",
+      "predicted_answer": "Miami",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7af23a55429931da12c994",
+      "agent_type": "react",
+      "gold_answer": "The Suite Life of Zack & Cody",
+      "predicted_answer": "The Suite Life of Zack & Cody",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab8634e5542990e739ec8de",
+      "agent_type": "react",
+      "gold_answer": "The Vanguard Group",
+      "predicted_answer": "Period dependency",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8836445542997e5c09a5a5",
+      "agent_type": "react",
+      "gold_answer": "public",
+      "predicted_answer": "Private",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae127c9554299422ee99612",
+      "agent_type": "react",
+      "gold_answer": "Nelson County",
+      "predicted_answer": "Nelson County",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac194db55429964131be23a",
+      "agent_type": "react",
+      "gold_answer": "Protestantism",
+      "predicted_answer": "Lutheranism",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab8eabb5542991b5579f03d",
+      "agent_type": "react",
+      "gold_answer": "Chrysler",
+      "predicted_answer": "Campbell Soup Company",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab234c65542993be8fa98c6",
+      "agent_type": "react",
+      "gold_answer": "Luca Guadagnino",
+      "predicted_answer": "Luca Guadagnino",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae524415542992663a4f121",
+      "agent_type": "react",
+      "gold_answer": "Helsinki, Finland",
+      "predicted_answer": "Helsinki",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e42df5542994959419954",
+      "agent_type": "react",
+      "gold_answer": "Ghanaian national team",
+      "predicted_answer": "Ghana national team",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abffc0d5542990832d3a1e2",
+      "agent_type": "react",
+      "gold_answer": "nuclear weapons",
+      "predicted_answer": "Nuclear weapons",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae6914755429908198fa627",
+      "agent_type": "react",
+      "gold_answer": "January 2001",
+      "predicted_answer": "January",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae78f3b554299540e5a5608",
+      "agent_type": "react",
+      "gold_answer": "CBS",
+      "predicted_answer": "The CW",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8b46925542995d1e6f133c",
+      "agent_type": "react",
+      "gold_answer": "August 11, 1946",
+      "predicted_answer": "August 11, 1946",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4f7fc5542991779162d43",
+      "agent_type": "react",
+      "gold_answer": "Volta",
+      "predicted_answer": "Volta Region",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "agent_type": "reflexion",
+      "gold_answer": "1755",
+      "predicted_answer": "1755",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "agent_type": "reflexion",
+      "gold_answer": "Dutch",
+      "predicted_answer": "Dutch",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac3e0f7554299194317388b",
+      "agent_type": "reflexion",
+      "gold_answer": "Kevin Spacey",
+      "predicted_answer": "Kevin Spacey",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae518655542993aec5ec139",
+      "agent_type": "reflexion",
+      "gold_answer": "40 members",
+      "predicted_answer": "40 members",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab985eb554299131ca42360",
+      "agent_type": "reflexion",
+      "gold_answer": "Greyia",
+      "predicted_answer": "Greyia",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8753d95542994846c1cd63",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "No",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab97d0a5542996be202051e",
+      "agent_type": "reflexion",
+      "gold_answer": "John Andr\u00e9",
+      "predicted_answer": "John Andr\u00e9",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adef1b35542993a75d263af",
+      "agent_type": "reflexion",
+      "gold_answer": "Salma Hayek Pinault",
+      "predicted_answer": "Salma Hayek",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a73b55855429978a71e9086",
+      "agent_type": "reflexion",
+      "gold_answer": "Gatwick Airport",
+      "predicted_answer": "Gatwick Airport",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae80919554299540e5a56f6",
+      "agent_type": "reflexion",
+      "gold_answer": "The Changing Scottish Landscape",
+      "predicted_answer": "\"The Changing Scottish Landscape\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae361605542994393b9e69b",
+      "agent_type": "reflexion",
+      "gold_answer": "\"Home of the Submarine Force\"",
+      "predicted_answer": "US Naval Submarine Base New London",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ac3a76e554299741d48a2be",
+      "agent_type": "reflexion",
+      "gold_answer": "U2",
+      "predicted_answer": "U2",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7557d75542992d0ec05f68",
+      "agent_type": "reflexion",
+      "gold_answer": "Laurie Metcalf",
+      "predicted_answer": "Laurie Metcalf",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8d12ca5542994ba4e3dbe2",
+      "agent_type": "reflexion",
+      "gold_answer": "Nairobi, Kenya",
+      "predicted_answer": "Dar es Salaam",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab7f6d35542993667794070",
+      "agent_type": "reflexion",
+      "gold_answer": "Cyclic Defrost",
+      "predicted_answer": "Cyclic Defrost",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac3d9135542995c82c4ac4c",
+      "agent_type": "reflexion",
+      "gold_answer": "729 at the 2010 census",
+      "predicted_answer": "729",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae129115542990adbacf722",
+      "agent_type": "reflexion",
+      "gold_answer": "Francis McPeake",
+      "predicted_answer": "Francis McPeake",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a86769c5542994775f60776",
+      "agent_type": "reflexion",
+      "gold_answer": "Slaughterhouse-Five",
+      "predicted_answer": "Slaughterhouse-Five",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab31864554299233954ff06",
+      "agent_type": "reflexion",
+      "gold_answer": "strings",
+      "predicted_answer": "String instrument",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "agent_type": "reflexion",
+      "gold_answer": "Ride a Wild Pony",
+      "predicted_answer": "The Many Adventures of Winnie the Pooh",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ac19f405542991316484b5b",
+      "agent_type": "reflexion",
+      "gold_answer": "dogs",
+      "predicted_answer": "Dog breeds",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae382ee5542992e3233c430",
+      "agent_type": "reflexion",
+      "gold_answer": "Modern thinkers associated with classical realism are Carl von Clausewitz",
+      "predicted_answer": "Classical realism",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5adcdf455542994ed6169c11",
+      "agent_type": "reflexion",
+      "gold_answer": "Royal Air Force",
+      "predicted_answer": "RAF",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac35a7e554299741d48a257",
+      "agent_type": "reflexion",
+      "gold_answer": "Norwegian language",
+      "predicted_answer": "Norwegian",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab2659e554299340b5254b2",
+      "agent_type": "reflexion",
+      "gold_answer": "the Parthian Empire",
+      "predicted_answer": "Sasanian Empire",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5adcbb815542994ed6169bde",
+      "agent_type": "reflexion",
+      "gold_answer": "Stone Brewing",
+      "predicted_answer": "Stone Brewing Co.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a74f8bd5542993748c8976a",
+      "agent_type": "reflexion",
+      "gold_answer": "Tim Cluess",
+      "predicted_answer": "Tim Cluess",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ade25ed5542997c77aded70",
+      "agent_type": "reflexion",
+      "gold_answer": "the Cold War (1947\u201391)",
+      "predicted_answer": "Cold War",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78ae8b5542990784727730",
+      "agent_type": "reflexion",
+      "gold_answer": "about 115 miles (185 km)",
+      "predicted_answer": "115 miles",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae12a4b55429920d52342df",
+      "agent_type": "reflexion",
+      "gold_answer": "Puli Alam",
+      "predicted_answer": "Puli Alam",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae22eae554299495565da30",
+      "agent_type": "reflexion",
+      "gold_answer": "310",
+      "predicted_answer": "310",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6aa4c55429953192ad359",
+      "agent_type": "reflexion",
+      "gold_answer": "\"Kitty Hawk\"",
+      "predicted_answer": "Kitty Hawk",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adf3e835542993a75d26442",
+      "agent_type": "reflexion",
+      "gold_answer": "Marvel",
+      "predicted_answer": "Nick Fury, Agent of S.H.I.E.L.D.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8ee3a755429917b4a5be02",
+      "agent_type": "reflexion",
+      "gold_answer": "Harry Lillis \"Bing\" Crosby Jr.",
+      "predicted_answer": "Bing Crosby",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac0dcf25542996f0d89cc2c",
+      "agent_type": "reflexion",
+      "gold_answer": "Jane Mayer",
+      "predicted_answer": "Jane Mayer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e618155429949594199b0",
+      "agent_type": "reflexion",
+      "gold_answer": "Albany",
+      "predicted_answer": "Albany County",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab916e155429919ba4e23a4",
+      "agent_type": "reflexion",
+      "gold_answer": "Chiwetel Ejiofor",
+      "predicted_answer": "Chiwetel Ejiofor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a713b325542994082a3e6b5",
+      "agent_type": "reflexion",
+      "gold_answer": "Agra",
+      "predicted_answer": "Agra",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87c13f5542996e4f30890c",
+      "agent_type": "reflexion",
+      "gold_answer": "Rome",
+      "predicted_answer": "Rome",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8843cd5542994846c1ce75",
+      "agent_type": "reflexion",
+      "gold_answer": "Buffalo",
+      "predicted_answer": "Mwabvi river",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab90d8955429916710eb0f1",
+      "agent_type": "reflexion",
+      "gold_answer": "Smoothie King Center",
+      "predicted_answer": "Smoothie King Center",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae788fa55429952e35ea964",
+      "agent_type": "reflexion",
+      "gold_answer": "extensive use of segues",
+      "predicted_answer": "Jam band sound",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae1925a554299492dc91b48",
+      "agent_type": "reflexion",
+      "gold_answer": "Charlotte Carnegie",
+      "predicted_answer": "Lady Charlotte Elliot",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae1443855429920d5234362",
+      "agent_type": "reflexion",
+      "gold_answer": "World War II",
+      "predicted_answer": "World War II",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac54c435542993e66e822d1",
+      "agent_type": "reflexion",
+      "gold_answer": "Oklahoma State University",
+      "predicted_answer": "Oklahoma State University",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7a77425542995eb53be83e",
+      "agent_type": "reflexion",
+      "gold_answer": "Brady Seals",
+      "predicted_answer": "Brady Seals",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a7153d05542994082a3e7dc",
+      "agent_type": "reflexion",
+      "gold_answer": "Nusretiye Mosque",
+      "predicted_answer": "Nusretiye Mosque",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae361805542992e3233c3c9",
+      "agent_type": "reflexion",
+      "gold_answer": "Georgetown University",
+      "predicted_answer": "Georgetown University",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72688c5542997f827839b2",
+      "agent_type": "reflexion",
+      "gold_answer": "Turkey",
+      "predicted_answer": "Turkey",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7ce0ce554299452d57ba92",
+      "agent_type": "reflexion",
+      "gold_answer": "William McKinley",
+      "predicted_answer": "William McKinley",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a83411655429966c78a6b5d",
+      "agent_type": "reflexion",
+      "gold_answer": "Justin Spitzer",
+      "predicted_answer": "Justin Spitzer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a877dd65542993e715abf79",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6087a554299110f2199be",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adbd70c55429947ff173843",
+      "agent_type": "reflexion",
+      "gold_answer": "Personal History",
+      "predicted_answer": "Personal History",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7796e05542992a6e59df0f",
+      "agent_type": "reflexion",
+      "gold_answer": "Netherlands",
+      "predicted_answer": "Netherlands",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc030e554299642a094bdc",
+      "agent_type": "reflexion",
+      "gold_answer": "1945 to 1951",
+      "predicted_answer": "1945 to 1951",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5a7bb7f2554299042af8f7b6",
+      "agent_type": "reflexion",
+      "gold_answer": "Gweilo",
+      "predicted_answer": "Gweilo",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8b3de95542997f31a41cc3",
+      "agent_type": "reflexion",
+      "gold_answer": "Tian Tan Buddha",
+      "predicted_answer": "1993",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5ab3bfd3554299233954ff99",
+      "agent_type": "reflexion",
+      "gold_answer": "Dirk Werner Nowitzki",
+      "predicted_answer": "Dirk Nowitzki",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9b7d555429970cfb8eb7a",
+      "agent_type": "reflexion",
+      "gold_answer": "Henry Lau",
+      "predicted_answer": "Henry Lau",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab6bf6d55429953192ad372",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae7cb9b5542994a481bbde2",
+      "agent_type": "reflexion",
+      "gold_answer": "Kalokuokamaile",
+      "predicted_answer": "Keka\u02bbaniau La\u02bbanui",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab1d6545542997061209588",
+      "agent_type": "reflexion",
+      "gold_answer": "Bocelli became completely blind at the age of 12",
+      "predicted_answer": "12 years old",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5addcb215542997dc7907033",
+      "agent_type": "reflexion",
+      "gold_answer": "Naomi Elaine Campbell",
+      "predicted_answer": "Naomi Campbell",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae528ed5542993aec5ec16e",
+      "agent_type": "reflexion",
+      "gold_answer": "Revengers Tragedy",
+      "predicted_answer": "Revengers Tragedy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8c7ced5542995e66a4761c",
+      "agent_type": "reflexion",
+      "gold_answer": "entertainment",
+      "predicted_answer": "Entertainment industry",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72f74a55429901807daf59",
+      "agent_type": "reflexion",
+      "gold_answer": "Rosie O'Donnell",
+      "predicted_answer": "Rosie O'Donnell",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1d4e8554299234fd04312",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Ian \"Rob\" Sitch",
+      "predicted_answer": "Rob Sitch",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a80aeef5542992097ad301a",
+      "agent_type": "reflexion",
+      "gold_answer": "The Shins",
+      "predicted_answer": "The Shins",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f66f155429969796c1a33",
+      "agent_type": "reflexion",
+      "gold_answer": "Denmark\u2013Norway\u2013Sweden",
+      "predicted_answer": "Denmark, Norway, Sweden",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abbda84554299642a094b5b",
+      "agent_type": "reflexion",
+      "gold_answer": "2",
+      "predicted_answer": "Mach 2",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5abe3dc65542993f32c2a0c4",
+      "agent_type": "reflexion",
+      "gold_answer": "8",
+      "predicted_answer": "Channel 8",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae489ab5542995ad6573d62",
+      "agent_type": "reflexion",
+      "gold_answer": "Mookie Blaylock",
+      "predicted_answer": "Mookie Blaylock",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e1b7155429965cec5ea6c",
+      "agent_type": "reflexion",
+      "gold_answer": "Fiat Chrysler Automobiles N.V.",
+      "predicted_answer": "Fiat Chrysler",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8fae205542997ba9cb32ec",
+      "agent_type": "reflexion",
+      "gold_answer": "American-Canadian mystery-drama",
+      "predicted_answer": "Mystery-drama",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae588cb55429960a22e0300",
+      "agent_type": "reflexion",
+      "gold_answer": "Chaerophyllum",
+      "predicted_answer": "Chaerophyllum",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a75e62f5542992d0ec06013",
+      "agent_type": "reflexion",
+      "gold_answer": "Tropicana Casino & Resort",
+      "predicted_answer": "Tropicana Casino & Resort Atlantic City",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac113e2554299294b21909a",
+      "agent_type": "reflexion",
+      "gold_answer": "Wildhorn, Bricusse and Cuden",
+      "predicted_answer": "Frank Wildhorn, Leslie Bricusse, Steve Cuden",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a82fe5055429966c78a6ad3",
+      "agent_type": "reflexion",
+      "gold_answer": "evangelical Christian",
+      "predicted_answer": "Evangelical Christianity",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e05ba5542995f4f402392",
+      "agent_type": "reflexion",
+      "gold_answer": "The Late Late Show",
+      "predicted_answer": "The Late Late Show",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7264ed5542990c210a411a",
+      "agent_type": "reflexion",
+      "gold_answer": "Blood and soil",
+      "predicted_answer": "Blood and soil",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ed10b5542995085b374a0",
+      "agent_type": "reflexion",
+      "gold_answer": "The Visit",
+      "predicted_answer": "The Visit",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5add8f055542990dbb2f7e6d",
+      "agent_type": "reflexion",
+      "gold_answer": "Rudolf H\u00f6ss",
+      "predicted_answer": "Kurt Gerstein and Rudolf H\u00f6ss",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a86ab7755429960ec39b6bf",
+      "agent_type": "reflexion",
+      "gold_answer": "an adventure novel",
+      "predicted_answer": "Adventure",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7a112a5542990783324e2b",
+      "agent_type": "reflexion",
+      "gold_answer": "drummer",
+      "predicted_answer": "Mark Gaudet: musician; Jan Axel Blomberg: drummer",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5ab870ee5542990e739ec8f6",
+      "agent_type": "reflexion",
+      "gold_answer": "Madeleine L'Engle",
+      "predicted_answer": "Madeleine L'Engle",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8810485542997e5c09a590",
+      "agent_type": "reflexion",
+      "gold_answer": "1.6 million passengers",
+      "predicted_answer": "Over 1.6 million",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8208ee5542990a1d231f1e",
+      "agent_type": "reflexion",
+      "gold_answer": "dinosaur",
+      "predicted_answer": "A large green dinosaur",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a86399e5542994775f60733",
+      "agent_type": "reflexion",
+      "gold_answer": "Punjabi/Pashtun",
+      "predicted_answer": "Punjabi/Pashtun",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78e9a2554299148911f995",
+      "agent_type": "reflexion",
+      "gold_answer": "Drillers Stadium",
+      "predicted_answer": "Drillers Stadium",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a84995d5542997b5ce3fee4",
+      "agent_type": "reflexion",
+      "gold_answer": "Alachua",
+      "predicted_answer": "Alachua County",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab941c2554299743d22ea88",
+      "agent_type": "reflexion",
+      "gold_answer": "Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",
+      "predicted_answer": "C. J. Cherryh",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8e5f1f5542995a26add4d6",
+      "agent_type": "reflexion",
+      "gold_answer": "Sapsali",
+      "predicted_answer": "Sapsali",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abf1ad15542997ec76fd3c2",
+      "agent_type": "reflexion",
+      "gold_answer": "Marquis de Lafayette",
+      "predicted_answer": "Marquis de Lafayette",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5cf625542996de7b71a22",
+      "agent_type": "reflexion",
+      "gold_answer": "University of Texas Longhorns",
+      "predicted_answer": "University of Texas Longhorns",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7c8ae855429935c91b5207",
+      "agent_type": "reflexion",
+      "gold_answer": "Alexander Porfiryevich Borodin",
+      "predicted_answer": "Alexander Borodin",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87106555429960ec39b71f",
+      "agent_type": "reflexion",
+      "gold_answer": "Rob Reiner",
+      "predicted_answer": "Rob Reiner",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f296f55429934daa2fd10",
+      "agent_type": "reflexion",
+      "gold_answer": "1974",
+      "predicted_answer": "1974",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae14b5c55429920d52343aa",
+      "agent_type": "reflexion",
+      "gold_answer": "Anderson Silva",
+      "predicted_answer": "Anderson Silva",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a88b3b4554299206df2b336",
+      "agent_type": "reflexion",
+      "gold_answer": "music",
+      "predicted_answer": "Opera",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5add67705542992ae4cec54f",
+      "agent_type": "reflexion",
+      "gold_answer": "Rafael Souza dos Anjos",
+      "predicted_answer": "Rafael Dos Anjos",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a875fee5542996e4f3087ab",
+      "agent_type": "reflexion",
+      "gold_answer": "Lysiloma",
+      "predicted_answer": "Lysiloma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab2b630554299545a2cfa17",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a851ba95542997175ce1f81",
+      "agent_type": "reflexion",
+      "gold_answer": "Dallas",
+      "predicted_answer": "Dallas",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1d0e8554299234fd0430a",
+      "agent_type": "reflexion",
+      "gold_answer": "Guthred or Guthfrith",
+      "predicted_answer": "Guthred",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae1ebf95542997283cd22f2",
+      "agent_type": "reflexion",
+      "gold_answer": "Interstate 22",
+      "predicted_answer": "Interstate 22",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a81d0515542990a1d231ed4",
+      "agent_type": "reflexion",
+      "gold_answer": "Las Vegas Strip in Paradise, Nevada",
+      "predicted_answer": "Flamingo Las Vegas",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae35e8c5542990afbd1e120",
+      "agent_type": "reflexion",
+      "gold_answer": "Don Jeffrey \"Jeff\" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",
+      "predicted_answer": "Jeff Meldrum",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a87ed5b5542994846c1cdfc",
+      "agent_type": "reflexion",
+      "gold_answer": "GNU GPLv3",
+      "predicted_answer": "GNU GPLv3 license",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abc41315542993a06baf8bb",
+      "agent_type": "reflexion",
+      "gold_answer": "Julie Taymor",
+      "predicted_answer": "Julie Taymor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7be1ab5542997c3ec972a9",
+      "agent_type": "reflexion",
+      "gold_answer": "Fortean",
+      "predicted_answer": "Fortean subjects",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a840e395542992ef85e239d",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae8167b55429952e35eaa06",
+      "agent_type": "reflexion",
+      "gold_answer": "Battle of the Rosebud",
+      "predicted_answer": "Battle of the Rosebud",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a776a805542993735360269",
+      "agent_type": "reflexion",
+      "gold_answer": "Double Agent",
+      "predicted_answer": "Double Agent",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4b9f75542990594ba9ca4",
+      "agent_type": "reflexion",
+      "gold_answer": "People! and The Carnabeats",
+      "predicted_answer": "People! and The Carnabeats",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78e3b955429974737f78f1",
+      "agent_type": "reflexion",
+      "gold_answer": "Sherwood Stewart",
+      "predicted_answer": "Sherwood Stewart",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a851b0d5542997175ce1f7f",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a78b5f7554299148911f95b",
+      "agent_type": "reflexion",
+      "gold_answer": "Todd McFarlane",
+      "predicted_answer": "Todd McFarlane",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4304a55429942dd415ec5",
+      "agent_type": "reflexion",
+      "gold_answer": "South America",
+      "predicted_answer": "South America",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72dcb45542992359bc31af",
+      "agent_type": "reflexion",
+      "gold_answer": "Aloe Vera of America",
+      "predicted_answer": "Aloe Vera of America",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e0ed25542991319bc9424",
+      "agent_type": "reflexion",
+      "gold_answer": "November 1, 2000",
+      "predicted_answer": "November 1, 2000",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9e477554299232ef4a25d",
+      "agent_type": "reflexion",
+      "gold_answer": "Woolworth Building",
+      "predicted_answer": "Woolworth Building",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab900045542991b5579f0c0",
+      "agent_type": "reflexion",
+      "gold_answer": "Midtown Manhattan in New York City,",
+      "predicted_answer": "Carnegie Hall, New York City",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab6e848554299710c8d1faa",
+      "agent_type": "reflexion",
+      "gold_answer": "August 19, 1968",
+      "predicted_answer": "August 19, 1968",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5a7dc2495542997cc2c4749a",
+      "agent_type": "reflexion",
+      "gold_answer": "1984 South Asian Games",
+      "predicted_answer": "South Asian Games",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a84e9d35542994c784dda84",
+      "agent_type": "reflexion",
+      "gold_answer": "the Switzerland national team",
+      "predicted_answer": "Switzerland",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7cfea2554299452d57babe",
+      "agent_type": "reflexion",
+      "gold_answer": "Werner Herzog Eats His Shoe",
+      "predicted_answer": "Werner Herzog Eats His Shoe",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae497f15542995ad6573db8",
+      "agent_type": "reflexion",
+      "gold_answer": "Distillery",
+      "predicted_answer": "Distillery",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae2133e554299495565d9e3",
+      "agent_type": "reflexion",
+      "gold_answer": "Kristine Leahy",
+      "predicted_answer": "Kristine Leahy",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abfe1115542997d64295909",
+      "agent_type": "reflexion",
+      "gold_answer": "Native American",
+      "predicted_answer": "paranormal phenomena",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8ce55f554299441c6b9f62",
+      "agent_type": "reflexion",
+      "gold_answer": "Tulsa",
+      "predicted_answer": "Tulsa, Oklahoma",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7c47c35542990527d55481",
+      "agent_type": "reflexion",
+      "gold_answer": "Army & Navy Stores",
+      "predicted_answer": "House of Fraser",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab4107a554299753aec5a2f",
+      "agent_type": "reflexion",
+      "gold_answer": "1961",
+      "predicted_answer": "1961",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a774e415542994aec3b7280",
+      "agent_type": "reflexion",
+      "gold_answer": "Kait Parker",
+      "predicted_answer": "Kait Parker",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abdf06355429976d4830a2d",
+      "agent_type": "reflexion",
+      "gold_answer": "against the feather of truth",
+      "predicted_answer": "Heart weighed against a feather.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ac4dd5542992d82986f76",
+      "agent_type": "reflexion",
+      "gold_answer": "Barnoldswick",
+      "predicted_answer": "Barnoldswick",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8f503c5542992414482a34",
+      "agent_type": "reflexion",
+      "gold_answer": "English",
+      "predicted_answer": "British",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8ec55f5542995a26add50c",
+      "agent_type": "reflexion",
+      "gold_answer": "4145 ft",
+      "predicted_answer": "Black Mountain summit height",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae1338d55429901ffe4ade1",
+      "agent_type": "reflexion",
+      "gold_answer": "the green fairy",
+      "predicted_answer": "la f\u00e9e verte",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7bea3d5542996dd594b847",
+      "agent_type": "reflexion",
+      "gold_answer": "Sean Maguire",
+      "predicted_answer": "Sean Maguire",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f567e5542992097ad2f22",
+      "agent_type": "reflexion",
+      "gold_answer": "2001",
+      "predicted_answer": "2001",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac26ac15542992f1f2b38bc",
+      "agent_type": "reflexion",
+      "gold_answer": "Sam Phillips",
+      "predicted_answer": "Sam Phillips",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adbcc085542996e6852523c",
+      "agent_type": "reflexion",
+      "gold_answer": "poi, Kalua pig, poke, lomi salmon, opihi, haupia",
+      "predicted_answer": "Poi, Kalua pig, poke, lomi salmon, opihi, haupia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae531695542990ba0bbb1fb",
+      "agent_type": "reflexion",
+      "gold_answer": "1945",
+      "predicted_answer": "1945",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ac2cb09554299657fa29066",
+      "agent_type": "reflexion",
+      "gold_answer": "Texas Longhorns men's basketball team",
+      "predicted_answer": "Texas Longhorns",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a82817555429954d2e2eb5a",
+      "agent_type": "reflexion",
+      "gold_answer": "\"Naked Killer\"",
+      "predicted_answer": "Naked Killer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae34b275542992e3233c371",
+      "agent_type": "reflexion",
+      "gold_answer": "Outstanding Lighting Design",
+      "predicted_answer": "Tony Award for Best Lighting Design",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "agent_type": "reflexion",
+      "gold_answer": "The Colomac Mine",
+      "predicted_answer": "Colomac Mine",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5add0f635542994ed6169c56",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4428c5542990594ba9bda",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a721a7655429971e9dc9271",
+      "agent_type": "reflexion",
+      "gold_answer": "Christopher Rich",
+      "predicted_answer": "Christopher Rich",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae532365542992663a4f150",
+      "agent_type": "reflexion",
+      "gold_answer": "2015",
+      "predicted_answer": "2015",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72f1cf5542994cef4bc414",
+      "agent_type": "reflexion",
+      "gold_answer": "Gary Oldman",
+      "predicted_answer": "Gary Oldman",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a749e1855429979e28829c3",
+      "agent_type": "reflexion",
+      "gold_answer": "Emilio \u00c1ngel S\u00e1nchez Vicario",
+      "predicted_answer": "Emilio S\u00e1nchez",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8b051255429971feec460e",
+      "agent_type": "reflexion",
+      "gold_answer": "U.S. Senator Pat McCarran",
+      "predicted_answer": "Pat McCarran",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7616755542992d0ec06028",
+      "agent_type": "reflexion",
+      "gold_answer": "Gulfport, Biloxi",
+      "predicted_answer": "Gulfport and Biloxi",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5ac0fd56554299012d1db679",
+      "agent_type": "reflexion",
+      "gold_answer": "Missouri",
+      "predicted_answer": "Missouri",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5adde73f5542992200553b94",
+      "agent_type": "reflexion",
+      "gold_answer": "comic",
+      "predicted_answer": "Both are fictional characters.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab506a05542990594ba9cd6",
+      "agent_type": "reflexion",
+      "gold_answer": "Sonerila",
+      "predicted_answer": "Scaevola",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a7f57a45542992097ad2f29",
+      "agent_type": "reflexion",
+      "gold_answer": "Liberal \"Venstre\" party",
+      "predicted_answer": "Venstre Reform Party",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8dee2455429917b4a5bce1",
+      "agent_type": "reflexion",
+      "gold_answer": "Pineapple Express",
+      "predicted_answer": "Harry Potter",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a7cd7f055429909bec7683e",
+      "agent_type": "reflexion",
+      "gold_answer": "Juilliard School",
+      "predicted_answer": "Juilliard School",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7cb8bc554299452d57b9be",
+      "agent_type": "reflexion",
+      "gold_answer": "27,000",
+      "predicted_answer": "27,000 spectators",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "agent_type": "reflexion",
+      "gold_answer": "87",
+      "predicted_answer": "87 parish churches",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a8cfa2e554299585d9e378b",
+      "agent_type": "reflexion",
+      "gold_answer": "professional footballer",
+      "predicted_answer": "Professional footballer",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab67bd355429954757d32f2",
+      "agent_type": "reflexion",
+      "gold_answer": "New York Giants",
+      "predicted_answer": "New York Giants",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abecdf45542997719eab5d4",
+      "agent_type": "reflexion",
+      "gold_answer": "Polk",
+      "predicted_answer": "Polk County",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e37095542995ed0d166d5",
+      "agent_type": "reflexion",
+      "gold_answer": "Sinclair Hill",
+      "predicted_answer": "Sinclair Hill",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8f18d555429918e830d189",
+      "agent_type": "reflexion",
+      "gold_answer": "Caistor is a town",
+      "predicted_answer": "Caistor",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7b85ac5542997c3ec971ef",
+      "agent_type": "reflexion",
+      "gold_answer": "Robot Overlords",
+      "predicted_answer": "Robot Overlords",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae617285542996de7b71b4c",
+      "agent_type": "reflexion",
+      "gold_answer": "South African-born",
+      "predicted_answer": "South African",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5ae7247b5542992ae0d163c1",
+      "agent_type": "reflexion",
+      "gold_answer": "November 10, 2017",
+      "predicted_answer": "November 10, 2017",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0ae4555429945ae959419",
+      "agent_type": "reflexion",
+      "gold_answer": "A mermaid",
+      "predicted_answer": "Mermaid",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae306115542992decbdcdc4",
+      "agent_type": "reflexion",
+      "gold_answer": "Hormel Foods Corporation",
+      "predicted_answer": "Spam",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ade4fcc5542997c77adeded",
+      "agent_type": "reflexion",
+      "gold_answer": "Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",
+      "predicted_answer": "Pim Fortuyn",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5abdd08d5542991f6610604c",
+      "agent_type": "reflexion",
+      "gold_answer": "Guardians of the Galaxy Vol. 2",
+      "predicted_answer": "Guardians of the Galaxy Vol. 2",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a72abb95542992359bc3162",
+      "agent_type": "reflexion",
+      "gold_answer": "Smith!",
+      "predicted_answer": "Smith!",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7f54665542992097ad2f1a",
+      "agent_type": "reflexion",
+      "gold_answer": "Bow River and the Elbow River",
+      "predicted_answer": "Bow River and Elbow River",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0bc185542993d6555ec29",
+      "agent_type": "reflexion",
+      "gold_answer": "Ben Savage",
+      "predicted_answer": "Ben Savage",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a864d9e5542994775f6073d",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5b25d5542990ba0bbb2bb",
+      "agent_type": "reflexion",
+      "gold_answer": "Christopher Haden-Guest",
+      "predicted_answer": "Christopher Guest",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae5e62455429929b0807a07",
+      "agent_type": "reflexion",
+      "gold_answer": "Italian",
+      "predicted_answer": "Italian",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "agent_type": "reflexion",
+      "gold_answer": "My Boss, My Hero",
+      "predicted_answer": "My Boss, My Hero",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abe87cb5542993f32c2a156",
+      "agent_type": "reflexion",
+      "gold_answer": "state-franchised",
+      "predicted_answer": "National Lottery",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae2b770554299495565db0f",
+      "agent_type": "reflexion",
+      "gold_answer": "March and April",
+      "predicted_answer": "March and April",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7af2a455429931da12c998",
+      "agent_type": "reflexion",
+      "gold_answer": "Miami",
+      "predicted_answer": "Miami",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7af23a55429931da12c994",
+      "agent_type": "reflexion",
+      "gold_answer": "The Suite Life of Zack & Cody",
+      "predicted_answer": "The Suite Life of Zack & Cody",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab8634e5542990e739ec8de",
+      "agent_type": "reflexion",
+      "gold_answer": "The Vanguard Group",
+      "predicted_answer": "Period dependent",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8836445542997e5c09a5a5",
+      "agent_type": "reflexion",
+      "gold_answer": "public",
+      "predicted_answer": "Private",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae127c9554299422ee99612",
+      "agent_type": "reflexion",
+      "gold_answer": "Nelson County",
+      "predicted_answer": "Nelson County",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "5ac194db55429964131be23a",
+      "agent_type": "reflexion",
+      "gold_answer": "Protestantism",
+      "predicted_answer": "Lutheranism",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab8eabb5542991b5579f03d",
+      "agent_type": "reflexion",
+      "gold_answer": "Chrysler",
+      "predicted_answer": "Campbell Soup Company",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ab234c65542993be8fa98c6",
+      "agent_type": "reflexion",
+      "gold_answer": "Luca Guadagnino",
+      "predicted_answer": "Luca Guadagnino",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae524415542992663a4f121",
+      "agent_type": "reflexion",
+      "gold_answer": "Helsinki, Finland",
+      "predicted_answer": "Helsinki",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5a7e42df5542994959419954",
+      "agent_type": "reflexion",
+      "gold_answer": "Ghanaian national team",
+      "predicted_answer": "Ghana national team",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5abffc0d5542990832d3a1e2",
+      "agent_type": "reflexion",
+      "gold_answer": "nuclear weapons",
+      "predicted_answer": "Nuclear weapons",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ae6914755429908198fa627",
+      "agent_type": "reflexion",
+      "gold_answer": "January 2001",
+      "predicted_answer": "January",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5ae78f3b554299540e5a5608",
+      "agent_type": "reflexion",
+      "gold_answer": "CBS",
+      "predicted_answer": "The CW",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "5a8b46925542995d1e6f133c",
+      "agent_type": "reflexion",
+      "gold_answer": "August 11, 1946",
+      "predicted_answer": "August 11, 1946",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "5ab4f7fc5542991779162d43",
+      "agent_type": "reflexion",
+      "gold_answer": "Volta",
+      "predicted_answer": "Volta Region",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json"
+  ],
+  "discussion": "This benchmark was executed in real mode and compares single-attempt ReAct against multi-attempt Reflexion on the same QA set. ReAct achieved EM=0.805 with average attempts=1, tokens=1678.78, and latency=2359.69 ms. Reflexion achieved EM=0.84 with average attempts=1.39, tokens=2443.65, and latency=3720.8 ms. The deltas (Reflexion minus ReAct) are EM=0.035, attempts=0.39, tokens=764.87, latency=1361.11 ms. From failure analysis, ReAct failures are distributed as {'none': 161, 'wrong_final_answer': 39}, while Reflexion failures are {'none': 168, 'wrong_final_answer': 32}. These numbers suggest reflection memory can recover from incomplete multi-hop chains and entity drift, but gains are constrained by evaluator quality and by whether the actor actually follows the strategy note on later attempts. Practical tradeoff is straightforward: improved correctness can require more attempts and therefore higher token usage and latency. Remaining errors usually indicate either unresolved evidence grounding or over-correction after reflection."
+}
